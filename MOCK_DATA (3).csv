@@ -1,0 +1,1001 @@
+order_id,customer_id,order_date,product_category,product_name,quantity,unit_price,total_amount ,payment_method,delivery_status,delivery_city
+67890,67890,01/16/2026,clothing,non velit nec,74,Peso,227.51,credit card,out for delivery,Rodas
+54321,24680,01/10/2025,home decor,accumsan felis ut,79,Yuan Renminbi,1031.37,credit card,out for delivery,Antou
+112233,98765,06/02/2026,home decor,morbi non lectus,51,Euro,428.07,Cash on Delivery,delivered,Paris 09
+112233,67890,08/17/2026,clothing,accumsan tortor quis,73,Rupiah,978.07,credit card,delivered,Pajannangger
+67890,54321,03/20/2026,home decor,suspendisse ornare consequat,81,Dollar,1885.16,credit card,in transit,Abraham’s Bay
+778899,67890,05/13/2026,home decor,suspendisse potenti in,17,Rupiah,1588.46,Cash on Delivery,out for delivery,Mangli
+67890,54321,04/26/2026,beauty products,nisl aenean lectus,31,Krona,312.0,Cash on Delivery,out for delivery,Varberg
+54321,67890,05/26/2025,beauty products,mauris morbi non,84,Yuan Renminbi,1305.02,credit card,delivered,Honglin
+445566,12345,07/22/2026,electronics,libero nam dui,9,Krona,1350.63,PayPal,out for delivery,Bohus
+112233,54321,09/30/2025,sports equipment,velit vivamus vel,53,Ruble,1592.72,PayPal,in transit,Shchelkovo
+778899,54321,02/26/2026,beauty products,vel pede morbi,12,Peso,1869.22,credit card,delivered,Jobabo
+12345,67890,10/11/2026,clothing,rhoncus dui vel,30,Yuan Renminbi,220.95,Cash on Delivery,delivered,Xiamayu
+13579,24680,09/10/2025,electronics,rhoncus dui vel,69,Ruble,235.68,Cash on Delivery,delivered,Energetik
+12345,67890,09/09/2025,electronics,vestibulum vestibulum ante,22,Rupiah,1876.28,credit card,delivered,Anyar
+12345,24680,11/06/2026,home decor,nec euismod scelerisque,49,Rupiah,481.58,PayPal,out for delivery,Bojonggenteng
+987654,12345,12/27/2026,sports equipment,sit amet nunc,42,Euro,1413.97,credit card,out for delivery,Alivéri
+987654,98765,01/11/2025,clothing,tempor convallis nulla,13,Rupiah,1469.38,credit card,delivered,Mulawato
+445566,67890,09/17/2026,sports equipment,sed lacus morbi,54,Euro,1438.13,Cash on Delivery,in transit,Leiden
+445566,67890,05/20/2026,sports equipment,posuere cubilia curae,49,Dong,1349.12,Cash on Delivery,out for delivery,Đông Thành
+112233,12345,04/13/2026,sports equipment,in libero ut,53,Peso,1765.85,credit card,in transit,Buenavista
+445566,67890,01/30/2025,electronics,vel nulla eget,55,Rupiah,1613.86,credit card,in transit,Lewolen
+54321,54321,12/01/2025,sports equipment,ante vel ipsum,21,Koruna,647.07,credit card,in transit,Mikulášovice
+445566,54321,03/23/2025,clothing,lacinia sapien quis,35,Rial,990.0,PayPal,delivered,Ḑawrān ad Daydah
+13579,12345,03/01/2025,beauty products,vivamus tortor duis,90,Ruble,215.88,Cash on Delivery,delivered,Urozhaynoye
+12345,24680,04/24/2026,clothing,amet sapien dignissim,76,Yuan Renminbi,1260.75,PayPal,out for delivery,Huicheng
+98765,54321,02/18/2026,clothing,volutpat quam pede,39,Real,448.28,PayPal,out for delivery,São Gabriel da Cachoeira
+112233,12345,04/14/2026,sports equipment,libero non mattis,90,Dong,672.84,Cash on Delivery,out for delivery,Ô Môn
+445566,54321,01/15/2025,home decor,ipsum primis in,82,Yuan Renminbi,1998.08,Cash on Delivery,out for delivery,Anjihai
+112233,24680,04/26/2026,home decor,libero convallis eget,23,Ruble,416.84,credit card,in transit,Sosnogorsk
+112233,67890,08/08/2025,home decor,non ligula pellentesque,97,Yuan Renminbi,236.32,credit card,out for delivery,Yanglang
+778899,98765,06/25/2025,home decor,nunc vestibulum ante,21,Hryvnia,1073.06,credit card,delivered,Chernelytsya
+778899,24680,06/27/2026,beauty products,dui luctus rutrum,46,Euro,1838.1,PayPal,out for delivery,Cabo de Vila
+67890,98765,10/19/2025,beauty products,primis in faucibus,34,Euro,116.75,credit card,in transit,Žirovnica
+67890,12345,09/21/2026,electronics,in porttitor pede,28,Kuna,1839.27,credit card,delivered,Brijest
+13579,67890,05/04/2025,clothing,sapien non mi,67,Rupiah,811.96,PayPal,delivered,Mungging
+98765,98765,02/26/2026,home decor,pellentesque ultrices phasellus,84,Euro,1694.76,PayPal,delivered,Agra
+13579,12345,06/10/2025,clothing,malesuada in imperdiet,82,Yuan Renminbi,1437.39,PayPal,out for delivery,Zhangbagou
+24680,24680,05/08/2026,electronics,eget vulputate ut,56,Yuan Renminbi,526.09,credit card,out for delivery,Chang’an
+67890,98765,08/04/2025,sports equipment,interdum eu tincidunt,75,Ruble,1490.97,Cash on Delivery,out for delivery,Novocherkassk
+67890,12345,09/19/2026,clothing,nisi at nibh,23,Euro,1168.03,Cash on Delivery,in transit,Zárkos
+112233,12345,09/22/2026,home decor,quam fringilla rhoncus,92,Ruble,235.52,credit card,delivered,Novokuz’minki
+445566,12345,02/05/2025,home decor,a pede posuere,63,Zloty,943.02,PayPal,out for delivery,Janowice
+67890,54321,04/19/2026,electronics,diam nam tristique,46,Zloty,918.6,Cash on Delivery,delivered,Świdnica
+67890,54321,04/22/2026,home decor,praesent id massa,35,Rupiah,1566.21,Cash on Delivery,delivered,Sigli
+445566,54321,09/30/2025,electronics,posuere cubilia curae,81,Won,1159.59,PayPal,in transit,Sakchu-ŭp
+987654,54321,01/20/2025,beauty products,hac habitasse platea,59,Rupiah,1144.18,Cash on Delivery,delivered,Lewotukan
+445566,24680,04/10/2025,beauty products,justo in blandit,51,Euro,1924.36,Cash on Delivery,out for delivery,Malesína
+67890,24680,03/03/2026,clothing,lectus vestibulum quam,12,Dollar,303.45,credit card,in transit,Seattle
+98765,67890,09/25/2025,home decor,congue elementum in,26,Peso,1881.77,credit card,in transit,San Juan
+112233,67890,07/02/2025,electronics,pede venenatis non,80,Euro,1834.8,credit card,delivered,Eixo
+12345,12345,12/01/2025,beauty products,ipsum primis in,70,Yuan Renminbi,1801.55,credit card,out for delivery,Zhenxing
+67890,24680,09/13/2025,beauty products,viverra diam vitae,3,Guarani,1015.37,Cash on Delivery,out for delivery,Doctor Juan León Mallorquín
+112233,24680,03/31/2026,electronics,pede justo lacinia,61,Afghani,1419.99,credit card,delivered,Mehtar Lām
+112233,24680,02/13/2026,beauty products,tempor convallis nulla,42,Yuan Renminbi,1593.64,PayPal,delivered,Aotou
+12345,67890,09/17/2025,sports equipment,augue vel accumsan,12,Yuan Renminbi,1813.06,PayPal,in transit,Hetou
+54321,98765,05/02/2025,home decor,dui nec nisi,87,Yuan Renminbi,914.42,Cash on Delivery,out for delivery,Yebaishou
+13579,12345,11/26/2025,electronics,proin eu mi,40,Ruble,1038.14,PayPal,out for delivery,Loshnitsa
+54321,54321,09/19/2025,clothing,felis eu sapien,32,Rupiah,1664.38,PayPal,delivered,Sembakung
+24680,98765,09/12/2026,electronics,sit amet cursus,78,Real,1163.73,credit card,out for delivery,Barra de São Francisco
+24680,98765,01/15/2025,beauty products,ut tellus nulla,61,Baht,1502.57,credit card,out for delivery,Ban Dan
+98765,67890,03/02/2026,beauty products,a feugiat et,69,Dollar,866.95,credit card,delivered,Louisville
+778899,24680,04/11/2026,electronics,duis mattis egestas,68,Yuan Renminbi,275.17,credit card,delivered,Tongyuanpu
+112233,24680,09/04/2026,sports equipment,lacinia erat vestibulum,66,Euro,1969.67,PayPal,out for delivery,Rungis
+445566,67890,06/27/2026,home decor,pellentesque at nulla,2,Franc,793.81,Cash on Delivery,out for delivery,Dapaong
+67890,24680,07/22/2026,home decor,sapien cursus vestibulum,95,Yuan Renminbi,1656.65,Cash on Delivery,in transit,Lubu
+112233,12345,03/28/2025,home decor,in faucibus orci,85,Rupiah,1751.7,PayPal,in transit,Riit
+67890,24680,10/04/2025,sports equipment,sit amet nunc,53,Peso,940.17,PayPal,delivered,Güines
+778899,24680,03/22/2025,clothing,cubilia curae mauris,67,Yuan Renminbi,1366.37,credit card,delivered,Dazuo
+987654,67890,02/26/2025,clothing,imperdiet nullam orci,95,Rand,677.66,PayPal,in transit,Willowmore
+778899,12345,11/20/2025,beauty products,lacinia nisi venenatis,84,Yuan Renminbi,275.25,credit card,in transit,Zhuli
+12345,98765,05/25/2025,sports equipment,ridiculus mus etiam,15,Euro,960.07,PayPal,delivered,Montélimar
+778899,67890,04/15/2026,clothing,bibendum imperdiet nullam,27,Dollar,235.75,credit card,in transit,Harbour Breton
+112233,98765,12/30/2025,home decor,elit proin interdum,92,Peso,291.51,credit card,in transit,Mercedes
+54321,98765,08/25/2026,electronics,maecenas tincidunt lacus,32,Yuan Renminbi,679.76,credit card,delivered,Fushan
+54321,24680,07/27/2026,beauty products,at nibh in,93,Naira,1863.94,Cash on Delivery,delivered,Kankara
+98765,54321,04/21/2026,beauty products,tortor eu pede,29,Ruble,513.86,credit card,in transit,Rudnya
+445566,12345,08/01/2025,electronics,proin eu mi,67,Euro,482.78,Cash on Delivery,in transit,Louriceira
+987654,12345,05/13/2026,home decor,ligula pellentesque ultrices,12,Dollar,1494.54,Cash on Delivery,out for delivery,Baños
+13579,54321,12/23/2026,electronics,mattis pulvinar nulla,1,Yuan Renminbi,1487.35,PayPal,out for delivery,Changbai
+13579,12345,01/27/2026,home decor,elit sodales scelerisque,36,Yuan Renminbi,1824.72,PayPal,delivered,Shichuan
+445566,12345,03/25/2025,electronics,in hac habitasse,60,Franc,856.99,credit card,out for delivery,Yanfolila
+445566,54321,02/14/2025,beauty products,sed sagittis nam,98,Baht,774.34,Cash on Delivery,in transit,Thap Than
+12345,67890,10/16/2026,home decor,est phasellus sit,37,Rupiah,149.31,PayPal,out for delivery,Krajansumbermujur
+13579,67890,04/15/2025,home decor,tristique tortor eu,27,Yuan Renminbi,413.91,PayPal,delivered,Jingzhou
+24680,54321,03/13/2025,beauty products,dui luctus rutrum,80,Krona,533.56,Cash on Delivery,in transit,Göteborg
+13579,98765,12/27/2025,home decor,vehicula consequat morbi,26,Peso,1009.71,credit card,out for delivery,Machagai
+98765,67890,10/18/2026,beauty products,massa donec dapibus,28,Krona,710.18,credit card,out for delivery,Stockholm
+778899,54321,07/26/2025,electronics,vestibulum quam sapien,56,Yuan Renminbi,1739.59,PayPal,out for delivery,Henggang
+778899,98765,09/12/2025,sports equipment,tristique est et,80,Rial,1409.36,credit card,delivered,Sanandaj
+13579,54321,04/25/2025,sports equipment,mattis pulvinar nulla,13,Zloty,1153.43,Cash on Delivery,in transit,Połajewo
+987654,54321,02/16/2026,electronics,luctus cum sociis,66,Yuan Renminbi,1750.51,Cash on Delivery,delivered,Altay
+778899,54321,09/06/2025,beauty products,integer tincidunt ante,18,Peso,934.99,PayPal,in transit,Balogo
+12345,98765,07/17/2026,beauty products,risus praesent lectus,23,Zloty,89.84,credit card,out for delivery,Złota
+112233,12345,08/15/2025,home decor,non sodales sed,1,Yuan Renminbi,517.93,PayPal,in transit,Mingyuedian
+778899,54321,05/08/2025,sports equipment,ante vel ipsum,55,Euro,1894.37,credit card,in transit,Pyhäjoki
+98765,12345,06/01/2025,sports equipment,convallis tortor risus,64,Rupiah,1134.55,Cash on Delivery,out for delivery,Maguwon
+987654,67890,06/18/2025,clothing,nec euismod scelerisque,54,Peso,1884.05,PayPal,delivered,Sogod
+12345,12345,10/18/2025,beauty products,venenatis tristique fusce,22,Yuan Renminbi,1120.26,PayPal,out for delivery,Meijiang
+24680,54321,01/24/2025,home decor,posuere cubilia curae,75,Koruna,1144.22,credit card,in transit,Luka nad Jihlavou
+778899,54321,11/25/2026,home decor,nec sem duis,42,Euro,1801.75,credit card,delivered,Telheira
+54321,12345,12/30/2026,clothing,risus praesent lectus,23,Yuan Renminbi,1640.14,Cash on Delivery,delivered,Zhongchuan
+445566,67890,12/07/2026,clothing,semper porta volutpat,65,Euro,555.22,PayPal,in transit,Orléans
+112233,24680,07/10/2025,beauty products,dolor quis odio,62,Euro,1098.23,Cash on Delivery,delivered,Saint-Étienne-du-Rouvray
+778899,12345,09/27/2025,electronics,nam congue risus,72,Yuan Renminbi,658.01,Cash on Delivery,in transit,Dongguang
+12345,98765,12/24/2025,sports equipment,quam fringilla rhoncus,45,Yuan Renminbi,212.74,PayPal,out for delivery,Chikeng
+24680,24680,09/25/2026,clothing,sollicitudin vitae consectetuer,99,Rupiah,1120.09,Cash on Delivery,in transit,Teongtoda
+12345,12345,04/08/2025,home decor,vestibulum sit amet,61,Rupiah,1748.93,Cash on Delivery,in transit,Cimenga
+67890,54321,06/04/2026,beauty products,rutrum neque aenean,21,Rupiah,1707.74,Cash on Delivery,out for delivery,Sukaratu
+12345,24680,10/31/2026,home decor,semper est quam,56,Yuan Renminbi,807.96,PayPal,delivered,Guchang
+54321,12345,10/23/2026,sports equipment,nibh in lectus,23,Rupiah,663.18,PayPal,in transit,Sawahrandu
+12345,24680,08/30/2025,beauty products,mattis egestas metus,46,Naira,1167.99,PayPal,in transit,Suleja
+98765,12345,07/19/2026,electronics,curabitur in libero,66,Yuan Renminbi,986.3,PayPal,out for delivery,Shangma
+778899,67890,07/03/2026,electronics,leo pellentesque ultrices,68,Lempira,346.92,PayPal,in transit,Petoa
+54321,67890,05/21/2025,beauty products,fusce posuere felis,49,Yen,1502.92,Cash on Delivery,out for delivery,Ushibuka
+987654,54321,10/11/2026,electronics,quam sapien varius,61,Bolivar,1219.66,credit card,in transit,Barrancas
+67890,12345,04/07/2025,beauty products,pede morbi porttitor,78,Yuan Renminbi,1462.23,Cash on Delivery,in transit,Jinquan
+112233,54321,10/28/2026,home decor,vitae ipsum aliquam,2,Yuan Renminbi,1208.1,credit card,delivered,Shimiaozi
+778899,54321,08/23/2026,beauty products,donec semper sapien,1,Peso,1775.08,Cash on Delivery,in transit,Limulan
+13579,98765,07/19/2025,sports equipment,luctus et ultrices,42,Dollar,1012.16,PayPal,out for delivery,Bells Corners
+12345,24680,11/05/2026,electronics,nisl nunc rhoncus,48,Yuan Renminbi,1285.12,credit card,out for delivery,Xinhe
+112233,12345,04/12/2026,clothing,malesuada in imperdiet,41,Peso,1511.34,credit card,delivered,Babug
+987654,67890,02/14/2025,sports equipment,nibh in lectus,20,Peso,973.75,credit card,in transit,Cardona
+987654,98765,03/28/2026,electronics,orci luctus et,78,Sol,460.12,Cash on Delivery,in transit,Jayanca
+12345,12345,09/30/2026,clothing,nunc viverra dapibus,32,Shekel,1761.01,PayPal,in transit,‘Abasān al Kabīrah
+54321,24680,01/09/2026,clothing,morbi ut odio,70,Euro,1860.37,PayPal,delivered,Melíti
+987654,54321,03/04/2025,beauty products,sit amet consectetuer,2,Rupiah,1307.34,Cash on Delivery,in transit,Kaum
+112233,24680,04/28/2026,clothing,ante vestibulum ante,61,Dollar,1968.95,PayPal,in transit,Bedford
+13579,67890,06/04/2026,home decor,blandit mi in,47,Yuan Renminbi,1223.92,PayPal,out for delivery,Fengli
+445566,12345,04/15/2025,beauty products,nunc purus phasellus,44,Yuan Renminbi,1730.03,Cash on Delivery,out for delivery,Huacao
+778899,54321,07/30/2026,home decor,vivamus vel nulla,72,Euro,130.15,credit card,out for delivery,Néa Plágia
+67890,54321,08/30/2026,clothing,blandit ultrices enim,100,Euro,487.23,PayPal,out for delivery,Stuttgart
+112233,67890,09/21/2026,electronics,ut erat curabitur,49,Peso,1517.74,Cash on Delivery,delivered,Amalfi
+445566,24680,04/03/2026,home decor,non lectus aliquam,91,Dollar,1371.76,credit card,out for delivery,Sydney
+13579,54321,11/14/2026,clothing,in faucibus orci,82,Zloty,1039.43,credit card,in transit,Nowogard
+445566,24680,11/05/2025,sports equipment,sit amet lobortis,71,Dollar,623.24,Cash on Delivery,delivered,Washington
+112233,54321,12/01/2025,home decor,ac consequat metus,72,Yuan Renminbi,1223.53,Cash on Delivery,delivered,Huayuanli
+54321,12345,03/21/2026,sports equipment,orci luctus et,79,Rupiah,1219.56,Cash on Delivery,delivered,Sumbersewu
+67890,24680,06/15/2026,sports equipment,rhoncus sed vestibulum,96,Dinar,951.38,credit card,out for delivery,Menzel Jemil
+54321,98765,11/21/2026,beauty products,integer a nibh,28,Ruble,463.72,credit card,delivered,Pevek
+987654,24680,02/22/2025,sports equipment,tortor quis turpis,99,Rial,1562.34,PayPal,out for delivery,pamas
+12345,67890,06/26/2026,beauty products,eleifend quam a,86,Euro,541.88,credit card,delivered,Hirvensalmi
+67890,67890,01/25/2026,clothing,eget eros elementum,62,Yuan Renminbi,269.24,credit card,in transit,Wangcun
+112233,54321,11/23/2026,electronics,turpis enim blandit,55,Won,1646.27,Cash on Delivery,out for delivery,Sinmak
+778899,98765,09/01/2026,clothing,praesent id massa,68,Rupiah,665.63,Cash on Delivery,out for delivery,Banjar Anyar
+112233,54321,11/06/2026,home decor,rutrum nulla nunc,53,Quetzal,1962.54,credit card,out for delivery,Cabricán
+67890,67890,10/24/2025,clothing,natoque penatibus et,80,Hryvnia,1580.24,Cash on Delivery,in transit,Khorol
+54321,24680,06/03/2026,beauty products,nonummy integer non,75,Yen,471.76,Cash on Delivery,out for delivery,Togitsu
+24680,54321,12/06/2026,electronics,aenean sit amet,59,Naira,1237.68,PayPal,in transit,Dikwa
+67890,98765,07/28/2026,sports equipment,nam tristique tortor,99,Quetzal,1407.91,PayPal,in transit,San Marcos
+12345,67890,06/22/2026,electronics,non mauris morbi,100,Krona,457.11,Cash on Delivery,in transit,Nossebro
+24680,12345,03/27/2025,sports equipment,elit sodales scelerisque,71,Hryvnia,920.3,credit card,in transit,Spas’ke
+24680,24680,02/23/2025,clothing,maecenas tincidunt lacus,13,Peso,1087.5,PayPal,in transit,Santa Lucía
+67890,67890,11/29/2026,clothing,non pretium quis,67,Rupiah,369.64,PayPal,in transit,Tutem
+24680,12345,12/16/2025,home decor,arcu sed augue,66,Zloty,1318.09,credit card,delivered,Grębków
+987654,24680,01/07/2025,clothing,vestibulum velit id,51,Ruble,1576.0,Cash on Delivery,delivered,Kastsyukowka
+67890,24680,11/03/2026,beauty products,aliquam lacus morbi,27,Yuan Renminbi,1247.69,credit card,out for delivery,Yingkeng
+98765,24680,11/18/2025,electronics,quis turpis eget,40,Zloty,97.62,PayPal,out for delivery,Ostrów Wielkopolski
+24680,98765,11/24/2026,beauty products,habitasse platea dictumst,43,Dollar,1649.69,PayPal,out for delivery,Charlotte
+98765,54321,09/23/2025,electronics,leo rhoncus sed,33,Rupiah,1127.74,Cash on Delivery,out for delivery,Kawangu Satu
+445566,24680,07/21/2026,clothing,facilisi cras non,76,Yuan Renminbi,1991.29,Cash on Delivery,in transit,Wuning
+12345,24680,12/24/2026,electronics,felis eu sapien,50,Rupiah,403.55,PayPal,in transit,Kedungdoro
+13579,24680,12/01/2026,electronics,non mauris morbi,93,Ruble,222.62,Cash on Delivery,in transit,Yur’yev-Pol’skiy
+67890,98765,12/09/2025,sports equipment,condimentum id luctus,1,Yuan Renminbi,127.47,PayPal,delivered,Xianxi
+13579,67890,06/12/2025,clothing,luctus nec molestie,87,Rupiah,336.41,Cash on Delivery,delivered,Basiong
+445566,67890,04/27/2026,sports equipment,dui nec nisi,93,Zloty,1119.93,Cash on Delivery,in transit,Nowy Sącz
+778899,67890,05/23/2026,sports equipment,ipsum integer a,66,Euro,1734.38,Cash on Delivery,delivered,Mönchengladbach
+12345,24680,03/05/2026,electronics,tristique est et,71,Peso,1955.76,credit card,out for delivery,General Pico
+24680,98765,04/21/2025,home decor,auctor gravida sem,95,Peso,1877.02,credit card,out for delivery,Tiguion
+13579,54321,08/13/2025,electronics,tristique in tempus,54,Yen,770.74,credit card,out for delivery,Yachimata
+54321,98765,07/13/2025,sports equipment,iaculis congue vivamus,90,Zloty,646.51,PayPal,delivered,Wieczfnia Kościelna
+778899,98765,12/26/2025,sports equipment,morbi non lectus,89,Sol,363.99,Cash on Delivery,in transit,Maranganí
+67890,98765,03/13/2025,clothing,nulla suspendisse potenti,15,Euro,306.66,credit card,in transit,Genova
+67890,54321,06/20/2026,home decor,tincidunt lacus at,19,Yuan Renminbi,1944.53,credit card,out for delivery,Xincheng
+112233,98765,05/06/2025,electronics,sed nisl nunc,96,Yuan Renminbi,872.52,Cash on Delivery,in transit,Xincheng
+54321,98765,01/29/2026,beauty products,interdum mauris non,79,Shilling,403.39,PayPal,delivered,Ruangwa
+54321,12345,02/02/2025,beauty products,cubilia curae duis,29,Rupiah,393.61,Cash on Delivery,out for delivery,Rancakuya
+67890,12345,01/18/2026,clothing,vulputate luctus cum,23,Sol,541.81,Cash on Delivery,delivered,Moquegua
+67890,67890,11/13/2026,clothing,vestibulum sagittis sapien,63,Peso,1265.8,credit card,delivered,Yuto
+24680,54321,07/08/2025,clothing,primis in faucibus,58,Euro,673.88,PayPal,delivered,Kiikala
+987654,67890,07/16/2025,sports equipment,mi pede malesuada,45,Yuan Renminbi,1560.21,PayPal,in transit,Wujiayao
+67890,54321,04/30/2026,electronics,eleifend pede libero,26,Shilling,1919.84,credit card,delivered,Masuguru
+12345,24680,01/13/2026,beauty products,adipiscing molestie hendrerit,57,Dollar,1879.39,PayPal,out for delivery,Houston
+67890,54321,07/03/2025,home decor,rutrum ac lobortis,93,Rupiah,1945.09,Cash on Delivery,out for delivery,Alung
+445566,24680,09/09/2026,beauty products,elementum ligula vehicula,69,Peso,569.04,PayPal,delivered,Pérez
+67890,98765,01/12/2026,beauty products,mus etiam vel,40,Peso,1960.6,credit card,out for delivery,Barrio San Luis
+12345,12345,06/30/2025,clothing,elementum ligula vehicula,69,Euro,656.09,Cash on Delivery,delivered,Rabat
+13579,12345,12/01/2026,sports equipment,diam neque vestibulum,97,Peso,1485.0,credit card,out for delivery,San Francisco
+987654,24680,10/24/2025,electronics,nascetur ridiculus mus,94,Euro,1152.16,PayPal,in transit,Metz
+67890,24680,03/16/2025,electronics,et ultrices posuere,1,Yuan Renminbi,83.86,credit card,delivered,Xiaojian
+778899,12345,05/21/2026,beauty products,nunc rhoncus dui,23,Naira,1115.04,credit card,delivered,Wurno
+13579,24680,09/22/2026,beauty products,fusce congue diam,39,Yuan Renminbi,1710.5,credit card,in transit,Baoshui
+13579,67890,12/20/2026,home decor,nunc nisl duis,33,Franc,923.9,Cash on Delivery,in transit,Ntsoudjini
+987654,24680,10/02/2025,sports equipment,accumsan tortor quis,70,Yuan Renminbi,1832.19,PayPal,out for delivery,Langjun
+67890,67890,10/07/2025,electronics,nisl duis bibendum,75,Dollar,41.3,PayPal,delivered,Augusta
+987654,24680,05/25/2026,electronics,morbi odio odio,14,Peso,394.38,Cash on Delivery,out for delivery,Cuevas
+987654,12345,04/17/2025,home decor,ultrices posuere cubilia,90,Shilling,1745.51,Cash on Delivery,in transit,Madimba
+24680,24680,03/14/2025,beauty products,diam nam tristique,26,Rupiah,1798.82,credit card,in transit,Krajan
+67890,67890,05/15/2026,clothing,malesuada in imperdiet,62,Ruble,1906.02,credit card,out for delivery,Zandak
+13579,12345,05/17/2026,electronics,non velit donec,90,Rupiah,753.88,credit card,out for delivery,Sambonggede
+98765,98765,01/23/2026,electronics,hac habitasse platea,89,Ruble,114.04,credit card,in transit,Belozërskoye
+98765,54321,06/06/2025,clothing,adipiscing elit proin,94,Tugrik,288.31,PayPal,delivered,Buga
+987654,67890,04/03/2025,electronics,mus etiam vel,94,Euro,348.19,credit card,delivered,Reims
+24680,24680,11/02/2026,home decor,fusce lacus purus,71,Yuan Renminbi,1324.67,Cash on Delivery,delivered,Shuangxikou
+98765,54321,01/10/2025,beauty products,non velit donec,90,Yuan Renminbi,1922.32,PayPal,in transit,Xiabeisi
+24680,98765,06/02/2026,clothing,sed sagittis nam,23,Yen,860.67,Cash on Delivery,out for delivery,Sakata
+24680,54321,07/28/2026,beauty products,posuere cubilia curae,93,Rupiah,1812.84,PayPal,delivered,Mandala
+112233,98765,12/01/2025,beauty products,nulla sed accumsan,35,Rupiah,1562.69,credit card,delivered,Bosen
+54321,24680,03/30/2026,sports equipment,lectus in quam,80,Real,1386.57,credit card,out for delivery,Itapagé
+778899,24680,01/12/2025,sports equipment,nam ultrices libero,66,Rial,1226.94,credit card,in transit,Jīroft
+54321,54321,01/04/2026,clothing,erat curabitur gravida,85,Yuan Renminbi,1124.01,PayPal,out for delivery,Sanli
+98765,67890,06/12/2025,sports equipment,natoque penatibus et,30,Peso,763.52,credit card,in transit,Maputi
+98765,54321,12/07/2026,clothing,elementum in hac,44,Peso,1091.19,credit card,in transit,Malawa
+987654,54321,02/01/2026,electronics,mattis egestas metus,98,Yuan Renminbi,1343.63,credit card,out for delivery,Qingguang
+778899,24680,05/07/2025,electronics,quis augue luctus,18,Ruble,496.61,PayPal,out for delivery,Severnyy
+12345,24680,12/28/2025,beauty products,turpis sed ante,24,Shekel,724.22,Cash on Delivery,out for delivery,Ḩablah
+67890,98765,10/12/2025,beauty products,leo maecenas pulvinar,55,Euro,1016.75,Cash on Delivery,out for delivery,Lescar
+12345,24680,04/07/2025,home decor,turpis nec euismod,87,Yuan Renminbi,1032.56,PayPal,in transit,Chongxing
+54321,98765,08/12/2026,electronics,vel enim sit,76,Yuan Renminbi,82.42,PayPal,out for delivery,Zuogaiduoma
+987654,54321,05/24/2026,electronics,accumsan tellus nisi,96,Peso,1817.78,Cash on Delivery,in transit,Liliongan
+112233,98765,08/11/2026,clothing,pellentesque ultrices mattis,49,Yuan Renminbi,1932.87,PayPal,delivered,Shuiyin
+67890,98765,05/25/2026,clothing,luctus et ultrices,88,Euro,569.53,Cash on Delivery,delivered,Carvalhal Redondo
+987654,24680,11/05/2025,home decor,vestibulum rutrum rutrum,57,Yuan Renminbi,942.79,PayPal,in transit,Tufang
+24680,12345,04/12/2026,home decor,vel lectus in,83,Yuan Renminbi,1400.34,Cash on Delivery,in transit,Fangcun
+54321,12345,09/18/2025,home decor,rutrum neque aenean,19,Som,331.51,credit card,out for delivery,Toktogul
+445566,24680,02/19/2026,beauty products,enim sit amet,13,Dram,1073.98,credit card,out for delivery,Ejmiatsin
+54321,12345,11/20/2026,sports equipment,sapien ut nunc,7,Yuan Renminbi,632.82,credit card,out for delivery,Xingcheng
+112233,54321,10/30/2025,beauty products,quisque erat eros,41,Peso,75.13,credit card,out for delivery,Cárdenas
+987654,98765,12/07/2026,home decor,ut at dolor,85,Euro,882.06,credit card,out for delivery,Vila Verde
+112233,67890,06/02/2026,home decor,dapibus duis at,96,Bolivar,892.64,PayPal,delivered,El Hatillo
+987654,24680,04/10/2025,sports equipment,posuere nonummy integer,42,Baht,996.0,PayPal,out for delivery,Damnoen Saduak
+98765,98765,10/05/2025,electronics,quisque arcu libero,30,Peso,1931.69,PayPal,out for delivery,Natonin
+987654,98765,05/31/2026,beauty products,sit amet eros,91,Euro,1919.46,PayPal,delivered,Vaulx-en-Velin
+445566,67890,01/17/2025,home decor,ante vel ipsum,29,Kuna,38.55,Cash on Delivery,out for delivery,Omiš
+445566,12345,02/17/2026,home decor,ante vel ipsum,93,Zloty,1306.74,PayPal,out for delivery,Mosina
+112233,98765,01/06/2025,clothing,felis eu sapien,65,Baht,656.04,Cash on Delivery,out for delivery,Khueang Nai
+12345,67890,07/23/2026,beauty products,libero ut massa,45,Yuan Renminbi,1888.46,PayPal,delivered,Hushi
+24680,12345,03/16/2026,electronics,quisque ut erat,38,Rupee,1677.62,Cash on Delivery,out for delivery,Khairpur
+24680,98765,10/28/2026,clothing,non mattis pulvinar,7,Rupiah,75.36,Cash on Delivery,out for delivery,Pariti
+778899,98765,11/13/2026,sports equipment,amet nulla quisque,25,Rupiah,1736.67,Cash on Delivery,delivered,Amahusu
+24680,54321,03/04/2026,beauty products,a feugiat et,79,Real,90.05,Cash on Delivery,delivered,Cabo Frio
+24680,98765,01/11/2026,sports equipment,cubilia curae donec,99,Dollar,1508.56,Cash on Delivery,out for delivery,Roseau
+54321,98765,12/09/2025,sports equipment,pede libero quis,69,Krone,1226.38,credit card,in transit,København
+24680,67890,06/18/2026,electronics,in purus eu,70,Koruna,889.84,PayPal,in transit,Hrabyně
+67890,98765,04/05/2026,beauty products,nam congue risus,24,Pound,1900.62,Cash on Delivery,out for delivery,Shirbīn
+112233,54321,09/23/2025,home decor,nascetur ridiculus mus,4,Euro,92.61,credit card,out for delivery,Mosteiro
+12345,54321,07/01/2025,clothing,consequat ut nulla,97,Euro,1918.37,credit card,out for delivery,Niort
+12345,54321,11/05/2026,clothing,donec dapibus duis,42,Yuan Renminbi,428.06,credit card,delivered,Jiangguanchi
+987654,54321,11/27/2025,sports equipment,lacus morbi sem,96,Guarani,1637.92,credit card,delivered,Bella Vista
+54321,98765,12/08/2026,beauty products,massa volutpat convallis,47,Dollar,1121.14,Cash on Delivery,out for delivery,Jacksonville
+67890,24680,05/07/2025,sports equipment,est et tempus,87,Yuan Renminbi,1918.91,credit card,out for delivery,Lingshan
+12345,24680,04/29/2025,electronics,purus aliquet at,8,Yuan Renminbi,1221.47,Cash on Delivery,in transit,Zhaoqing
+54321,12345,11/14/2025,electronics,ante vel ipsum,65,Dollar,907.41,credit card,out for delivery,Fredericton
+445566,54321,09/26/2026,beauty products,id mauris vulputate,95,Ruble,122.86,Cash on Delivery,delivered,Argayash
+987654,98765,07/07/2025,electronics,nunc rhoncus dui,97,Peso,694.36,credit card,in transit,Quimbaya
+112233,12345,11/07/2026,beauty products,nibh ligula nec,52,Bolivar,765.81,credit card,delivered,Cabudare
+24680,54321,07/25/2025,electronics,morbi non lectus,53,Euro,1265.53,Cash on Delivery,in transit,Praia do Ribatejo
+13579,98765,11/29/2025,clothing,in felis eu,12,Dram,1692.61,Cash on Delivery,in transit,Meghrashen
+112233,54321,03/10/2026,beauty products,diam vitae quam,6,Dollar,213.87,PayPal,out for delivery,Trinity
+445566,54321,09/10/2026,sports equipment,erat vestibulum sed,96,Rand,451.4,PayPal,out for delivery,Elliot
+98765,12345,08/16/2026,home decor,purus eu magna,64,Krone,1421.55,credit card,in transit,Oslo
+24680,67890,05/26/2025,clothing,nunc commodo placerat,54,Rupiah,750.38,PayPal,delivered,Polo
+98765,54321,05/20/2025,electronics,arcu adipiscing molestie,57,Real,833.78,PayPal,in transit,Piracanjuba
+98765,67890,03/15/2025,sports equipment,massa tempor convallis,95,Bolivar,1690.45,credit card,out for delivery,Cariaco
+13579,54321,05/13/2026,clothing,cum sociis natoque,87,Peso,1255.44,PayPal,in transit,San Isidro
+98765,12345,10/14/2026,sports equipment,eu interdum eu,80,Yuan Renminbi,1129.58,credit card,in transit,Baoji
+98765,12345,08/17/2026,clothing,cum sociis natoque,88,Peso,1072.68,PayPal,delivered,Biga
+12345,24680,01/28/2025,electronics,molestie hendrerit at,59,Yen,1080.28,credit card,out for delivery,Nagano-shi
+98765,67890,04/18/2025,home decor,volutpat eleifend donec,13,Koruna,925.98,Cash on Delivery,out for delivery,Nesovice
+13579,67890,07/16/2026,home decor,in hac habitasse,67,Real,950.24,credit card,delivered,Itapagé
+24680,67890,02/08/2025,sports equipment,nullam sit amet,30,Peso,844.87,credit card,out for delivery,Pirané
+24680,67890,05/20/2025,electronics,felis fusce posuere,72,Franc,1223.0,credit card,out for delivery,Bélabo
+67890,12345,12/23/2025,beauty products,venenatis lacinia aenean,89,Ruble,1145.06,Cash on Delivery,in transit,Berezniki
+778899,24680,11/12/2026,home decor,quam pharetra magna,50,Yuan Renminbi,932.09,PayPal,out for delivery,Yanhe
+987654,12345,05/18/2026,clothing,mauris lacinia sapien,53,Euro,51.61,credit card,out for delivery,Aubagne
+54321,67890,02/03/2025,home decor,proin leo odio,57,Baht,361.81,PayPal,out for delivery,Si Prachan
+13579,54321,10/02/2025,beauty products,pharetra magna vestibulum,59,Zloty,1472.11,Cash on Delivery,out for delivery,Reszel
+13579,67890,04/25/2025,beauty products,mauris non ligula,38,Afghani,1713.24,Cash on Delivery,out for delivery,Khudāydād Khēl
+445566,24680,10/11/2026,beauty products,lobortis est phasellus,55,Ruble,1570.51,Cash on Delivery,delivered,Nizhniy Kislyay
+112233,98765,03/31/2026,beauty products,ultricies eu nibh,33,Ruble,1600.33,PayPal,delivered,Meshcherino
+987654,24680,01/10/2026,beauty products,nulla ac enim,21,Ruble,127.15,Cash on Delivery,delivered,Vagonoremont
+13579,54321,06/15/2025,electronics,nibh quisque id,37,Euro,484.58,credit card,in transit,Haljala
+778899,54321,09/03/2025,clothing,dolor quis odio,25,Rupiah,89.68,PayPal,out for delivery,Uwa
+13579,24680,01/25/2026,clothing,integer tincidunt ante,42,Zloty,555.58,Cash on Delivery,delivered,Bozkow
+13579,12345,09/29/2025,beauty products,dictumst morbi vestibulum,25,Rupiah,1667.28,PayPal,out for delivery,Parigi
+987654,54321,02/12/2026,electronics,id ornare imperdiet,58,Euro,1247.05,PayPal,in transit,Koungou
+987654,98765,06/19/2026,sports equipment,porta volutpat quam,64,Dinar,1980.67,Cash on Delivery,delivered,Gornji Breg
+13579,24680,02/25/2025,sports equipment,donec diam neque,19,Euro,275.97,Cash on Delivery,in transit,Agkathiá
+987654,54321,11/29/2025,home decor,amet consectetuer adipiscing,53,Euro,388.46,credit card,in transit,Águas
+445566,24680,03/22/2025,electronics,aenean auctor gravida,1,Peso,1041.48,Cash on Delivery,delivered,San Juan
+987654,12345,05/05/2026,beauty products,et tempus semper,84,Peso,303.13,credit card,delivered,Lombog
+445566,98765,11/21/2026,home decor,venenatis non sodales,13,Yuan Renminbi,831.94,PayPal,delivered,Huangcun
+67890,54321,06/06/2026,sports equipment,consectetuer eget rutrum,15,Yuan Renminbi,982.46,Cash on Delivery,in transit,Yuexi
+98765,24680,12/27/2026,electronics,dolor quis odio,61,Euro,1966.14,Cash on Delivery,in transit,Krimpen aan den IJssel
+112233,98765,09/30/2025,beauty products,amet eleifend pede,22,Yuan Renminbi,691.8,PayPal,out for delivery,Dongjie
+24680,54321,08/18/2026,home decor,erat quisque erat,26,Lev,692.26,PayPal,delivered,Kavarna
+24680,24680,12/07/2025,clothing,in felis eu,13,Rial,724.33,Cash on Delivery,delivered,Ḩammām Damt
+24680,54321,12/22/2025,clothing,quam a odio,49,Euro,157.74,credit card,delivered,Granada
+67890,54321,09/19/2025,electronics,risus semper porta,100,Koruna,1339.56,credit card,in transit,Štítina
+98765,12345,11/03/2026,beauty products,donec vitae nisi,89,Peso,1104.44,PayPal,delivered,Cipolletti
+12345,67890,09/11/2025,clothing,lorem vitae mattis,14,Ruble,543.26,Cash on Delivery,in transit,Kapotnya
+24680,98765,11/10/2025,clothing,pede libero quis,71,Yuan Renminbi,1327.22,PayPal,in transit,Dayuan
+24680,12345,09/13/2025,electronics,tincidunt in leo,30,Euro,227.76,Cash on Delivery,out for delivery,Leeuwarden
+445566,12345,06/04/2025,beauty products,sed nisl nunc,36,Yuan Renminbi,1480.49,credit card,delivered,Shanhou
+67890,98765,08/23/2025,home decor,sed nisl nunc,93,Yuan Renminbi,1154.89,PayPal,out for delivery,Wangcungang
+12345,54321,07/24/2025,beauty products,nulla facilisi cras,30,Yuan Renminbi,354.11,PayPal,delivered,Xianxi
+778899,24680,05/02/2025,home decor,morbi ut odio,89,Som,588.83,PayPal,out for delivery,Gul’cha
+54321,54321,10/10/2025,clothing,nisl duis bibendum,43,Hryvnia,1883.21,Cash on Delivery,delivered,Znomenka
+13579,24680,12/11/2025,beauty products,nisi volutpat eleifend,26,Peso,696.01,PayPal,delivered,San Roque
+987654,67890,05/11/2025,sports equipment,imperdiet nullam orci,48,Hryvnia,321.52,Cash on Delivery,out for delivery,Ralevka
+24680,12345,08/02/2026,clothing,in leo maecenas,46,Euro,519.29,Cash on Delivery,delivered,Roma
+12345,98765,11/09/2025,electronics,pretium quis lectus,59,Peso,1527.69,PayPal,out for delivery,El Pino
+98765,54321,06/18/2026,electronics,maecenas leo odio,74,Yuan Renminbi,896.61,credit card,delivered,Zaoshi
+987654,24680,10/30/2026,electronics,aliquet ultrices erat,7,Krona,1390.35,PayPal,out for delivery,Själevad
+24680,54321,03/27/2026,sports equipment,rutrum ac lobortis,94,Euro,1380.54,PayPal,in transit,Rio de Mouro
+67890,54321,12/10/2026,electronics,mollis molestie lorem,35,Krona,1505.33,Cash on Delivery,in transit,Enköping
+54321,54321,06/23/2025,beauty products,eu magna vulputate,74,Lempira,1996.62,credit card,delivered,San Marcos
+98765,24680,04/25/2026,beauty products,pharetra magna vestibulum,77,Lev,1041.61,credit card,in transit,Smolyan
+987654,24680,01/22/2026,beauty products,erat curabitur gravida,76,Sol,897.1,PayPal,delivered,Cotaparaco
+24680,67890,05/06/2026,clothing,blandit lacinia erat,8,Ruble,284.61,Cash on Delivery,in transit,Sertolovo
+67890,67890,07/29/2025,sports equipment,nisl nunc nisl,48,Sol,1481.47,PayPal,delivered,Tibillo
+13579,67890,06/26/2025,sports equipment,tincidunt nulla mollis,30,Real,629.14,PayPal,out for delivery,Rio Claro
+778899,12345,10/15/2026,home decor,amet turpis elementum,80,Yuan Renminbi,937.99,credit card,delivered,Dongpu
+24680,98765,02/16/2026,sports equipment,consectetuer adipiscing elit,91,Ruble,1631.6,PayPal,in transit,Nakhabino
+445566,12345,03/09/2026,home decor,cras non velit,35,Yuan Renminbi,431.98,PayPal,in transit,Zaoshi
+112233,67890,05/14/2026,clothing,mattis nibh ligula,77,Peso,1420.8,Cash on Delivery,in transit,Tran
+445566,67890,01/18/2026,sports equipment,lobortis vel dapibus,41,Krona,607.18,Cash on Delivery,out for delivery,Göteborg
+987654,24680,12/27/2025,beauty products,consequat varius integer,82,Peso,57.25,Cash on Delivery,delivered,Orito
+445566,67890,03/21/2025,electronics,molestie hendrerit at,54,Yuan Renminbi,695.1,Cash on Delivery,delivered,Xinxing
+98765,67890,12/19/2026,clothing,lorem integer tincidunt,56,Euro,472.66,PayPal,out for delivery,Flor da Mata
+24680,98765,02/06/2025,sports equipment,faucibus orci luctus,33,Ariary,386.12,PayPal,in transit,Ampasimanolotra
+445566,54321,06/25/2025,beauty products,nam tristique tortor,41,Som,1813.14,Cash on Delivery,in transit,Iradan
+445566,24680,12/16/2026,electronics,ornare consequat lectus,75,Rupiah,1211.39,PayPal,delivered,Tegalgede
+112233,54321,07/06/2025,home decor,tincidunt nulla mollis,82,Krone,317.28,credit card,in transit,Oslo
+54321,12345,06/06/2025,electronics,aenean sit amet,3,Yuan Renminbi,643.04,Cash on Delivery,in transit,Donglu
+54321,67890,02/25/2025,home decor,rhoncus mauris enim,34,Euro,564.07,credit card,out for delivery,Angers
+24680,54321,04/28/2026,beauty products,velit eu est,82,Rupiah,61.59,PayPal,in transit,Ardirejo
+13579,12345,07/21/2025,sports equipment,tempor convallis nulla,4,Dollar,1207.25,Cash on Delivery,in transit,Cedar Rapids
+445566,54321,03/01/2025,electronics,ut mauris eget,32,Rial,1635.65,PayPal,out for delivery,Ḩabūr
+24680,12345,02/11/2025,electronics,in quis justo,71,Som,1664.75,Cash on Delivery,delivered,Quva
+67890,54321,06/17/2025,home decor,curabitur in libero,48,Shilling,242.24,PayPal,delivered,Baidoa
+445566,98765,01/28/2026,clothing,turpis donec posuere,68,Peso,1919.22,PayPal,delivered,Cerro Azul
+54321,98765,06/29/2025,electronics,maecenas pulvinar lobortis,13,Kina,981.46,credit card,in transit,Madang
+12345,12345,10/23/2026,electronics,sed lacus morbi,44,Euro,487.91,PayPal,delivered,Mitrópoli
+24680,98765,12/16/2025,beauty products,pharetra magna vestibulum,75,Real,892.45,PayPal,out for delivery,Camanducaia
+24680,98765,10/19/2025,clothing,nisl duis ac,69,Euro,992.99,Cash on Delivery,delivered,Sevilla
+13579,24680,02/08/2026,sports equipment,eu interdum eu,75,Rupiah,1414.04,Cash on Delivery,delivered,Kadukaung
+13579,12345,10/15/2026,home decor,vulputate elementum nullam,86,Yuan Renminbi,634.07,Cash on Delivery,delivered,Dabagou
+778899,67890,03/25/2026,sports equipment,mi sit amet,2,Kwanza,1946.39,Cash on Delivery,delivered,Malanje
+98765,12345,05/28/2026,sports equipment,faucibus accumsan odio,66,Sol,561.88,credit card,in transit,Acarí
+24680,98765,10/05/2026,electronics,etiam pretium iaculis,98,Zloty,401.95,credit card,delivered,Raszczyce
+98765,24680,05/11/2026,electronics,lacinia erat vestibulum,92,Krona,614.72,credit card,out for delivery,Lysekil
+24680,98765,05/03/2025,home decor,proin eu mi,40,Euro,639.65,credit card,in transit,Benavila
+67890,98765,11/01/2025,home decor,faucibus orci luctus,70,Yuan Renminbi,873.93,PayPal,in transit,Baicheng
+445566,12345,11/11/2026,clothing,arcu adipiscing molestie,39,Real,586.85,credit card,delivered,Itapema
+12345,54321,08/22/2025,clothing,non mauris morbi,69,Rupiah,400.84,Cash on Delivery,in transit,Kasreman
+778899,67890,11/27/2025,home decor,condimentum neque sapien,33,Peso,1448.65,PayPal,out for delivery,Santa Ignacia
+98765,98765,01/27/2025,clothing,potenti in eleifend,31,Won,339.73,PayPal,out for delivery,Puan
+54321,24680,10/02/2025,clothing,suscipit ligula in,9,Baht,276.69,credit card,in transit,Lang Suan
+67890,54321,05/17/2025,electronics,id luctus nec,4,Yuan Renminbi,1814.17,Cash on Delivery,out for delivery,Yuankeng
+54321,12345,10/09/2026,home decor,hac habitasse platea,60,Yuan Renminbi,800.6,credit card,out for delivery,Pingwang
+13579,12345,11/05/2025,home decor,potenti nullam porttitor,61,Naira,777.11,credit card,in transit,Minna
+67890,98765,11/14/2026,electronics,ultrices phasellus id,27,Yuan Renminbi,1306.55,Cash on Delivery,in transit,Huangyang
+67890,67890,07/29/2026,home decor,donec quis orci,8,Real,1209.46,credit card,in transit,União da Vitória
+445566,54321,06/04/2026,home decor,tincidunt nulla mollis,36,Yuan Renminbi,55.37,Cash on Delivery,out for delivery,Muye
+98765,98765,04/09/2025,clothing,pretium quis lectus,32,Hryvnia,1915.23,credit card,delivered,Sarata
+12345,24680,01/21/2025,clothing,nulla elit ac,43,Dong,1973.47,credit card,in transit,Thị Trấn Na Sầm
+24680,67890,12/30/2025,clothing,vel augue vestibulum,48,Zloty,1670.01,Cash on Delivery,delivered,Goworowo
+987654,67890,08/04/2025,home decor,consequat metus sapien,70,Rupiah,1179.09,Cash on Delivery,out for delivery,Lete
+98765,98765,10/28/2026,electronics,quam a odio,56,Franc,430.65,PayPal,delivered,Ncue
+67890,67890,06/12/2025,sports equipment,mi sit amet,49,Shilling,33.32,credit card,out for delivery,Namayingo
+13579,67890,02/28/2026,clothing,etiam pretium iaculis,24,Shekel,689.46,credit card,in transit,Masḩah
+24680,98765,03/27/2025,sports equipment,posuere cubilia curae,7,Dollar,548.38,Cash on Delivery,delivered,Sydney
+24680,98765,01/07/2026,electronics,faucibus orci luctus,21,Dollar,1395.19,PayPal,delivered,Piggotts
+12345,24680,10/11/2025,sports equipment,enim sit amet,14,Euro,154.47,credit card,delivered,Ede
+987654,54321,01/29/2026,home decor,mattis egestas metus,99,Yen,1797.25,Cash on Delivery,out for delivery,Hatogaya-honchō
+54321,67890,08/09/2025,beauty products,a suscipit nulla,3,Baht,1490.77,PayPal,delivered,Betong
+24680,98765,02/19/2026,electronics,ut mauris eget,10,Yuan Renminbi,39.12,credit card,delivered,Garmo
+54321,98765,03/27/2025,clothing,ipsum ac tellus,17,Rupiah,1566.71,PayPal,in transit,Likupang
+987654,54321,08/09/2026,electronics,turpis eget elit,40,Euro,1968.16,Cash on Delivery,out for delivery,Seixo Alvo
+445566,54321,08/08/2025,clothing,luctus rutrum nulla,64,Franc,286.32,credit card,in transit,Luzern
+24680,24680,01/03/2025,clothing,in faucibus orci,49,Rupiah,695.36,PayPal,out for delivery,Ngromo
+445566,12345,04/08/2026,sports equipment,tristique fusce congue,8,Peso,871.53,PayPal,in transit,Malinta
+445566,12345,03/22/2025,beauty products,ac lobortis vel,15,Yuan Renminbi,468.86,credit card,delivered,Juxing
+12345,67890,06/11/2026,home decor,sapien non mi,6,Ruble,57.73,PayPal,delivered,Privodino
+24680,54321,02/14/2025,electronics,sagittis sapien cum,72,Rupiah,1657.76,PayPal,delivered,Sruki
+778899,24680,05/21/2026,home decor,ultrices enim lorem,86,Sol,1826.79,Cash on Delivery,out for delivery,Tacna
+12345,24680,03/23/2026,home decor,rhoncus sed vestibulum,45,Ringgit,908.04,Cash on Delivery,delivered,Kuching
+24680,24680,08/14/2025,beauty products,porta volutpat quam,81,Yuan Renminbi,1624.32,credit card,in transit,Qingzhou
+987654,24680,02/08/2025,electronics,integer ac neque,15,Cordoba,145.2,Cash on Delivery,delivered,La Jicaral
+987654,24680,10/28/2026,home decor,suscipit ligula in,82,Yuan Renminbi,1511.51,Cash on Delivery,in transit,Shangwuzhuang
+24680,24680,01/27/2026,beauty products,odio consequat varius,21,Peso,1748.9,Cash on Delivery,in transit,Alcalá
+13579,67890,09/23/2025,home decor,convallis eget eleifend,11,Rupiah,1282.36,Cash on Delivery,out for delivery,Rerawere
+67890,98765,04/28/2025,clothing,ultrices posuere cubilia,90,Yuan Renminbi,399.92,Cash on Delivery,delivered,Tianmen
+24680,24680,09/26/2025,electronics,in sagittis dui,69,Euro,1007.31,Cash on Delivery,in transit,Amersfoort
+778899,67890,03/19/2025,electronics,ut blandit non,85,Dollar,377.17,credit card,in transit,Sonzacate
+778899,24680,10/26/2025,beauty products,eleifend luctus ultricies,52,Zloty,1392.23,credit card,in transit,Górzno
+67890,12345,06/08/2025,home decor,amet nunc viverra,54,Dirham,1500.84,credit card,delivered,Taounza
+112233,24680,04/25/2026,beauty products,posuere cubilia curae,14,Yuan Renminbi,376.54,PayPal,delivered,Shatian
+98765,67890,08/03/2025,electronics,orci luctus et,13,Yuan Renminbi,120.5,PayPal,in transit,Shalang
+445566,67890,09/29/2026,home decor,in purus eu,53,Real,252.29,credit card,delivered,Mata de São João
+98765,12345,08/22/2025,sports equipment,mi sit amet,76,Krona,933.74,Cash on Delivery,delivered,Uppsala
+12345,24680,06/11/2026,electronics,nibh in lectus,33,Yuan Renminbi,1359.0,credit card,delivered,Heqing
+98765,12345,10/10/2026,clothing,ut mauris eget,14,Peso,358.16,PayPal,out for delivery,Gasan
+98765,54321,12/23/2026,electronics,at lorem integer,7,Pound,590.57,Cash on Delivery,delivered,Ma‘arrat an Nu‘mān
+778899,54321,12/07/2026,clothing,tempus vivamus in,36,Euro,1420.76,Cash on Delivery,out for delivery,Markópoulo Oropoú
+67890,98765,03/29/2025,electronics,sollicitudin ut suscipit,61,Yuan Renminbi,1840.82,credit card,out for delivery,Shimeitang
+54321,98765,12/24/2025,electronics,sit amet eros,77,Rupiah,1990.62,credit card,out for delivery,Nguken
+445566,54321,06/11/2026,clothing,tristique est et,71,Ruble,1989.49,PayPal,delivered,Shchukino
+112233,67890,02/01/2025,sports equipment,ut odio cras,20,Yen,570.63,Cash on Delivery,in transit,Kannabechō-yahiro
+112233,67890,06/01/2026,clothing,nec nisi vulputate,68,Dong,1786.9,credit card,delivered,Thị Trấn Vạn Hà
+112233,54321,09/15/2025,clothing,condimentum id luctus,31,Hryvnia,1617.68,Cash on Delivery,delivered,Yenakiyeve
+445566,24680,03/23/2026,electronics,tristique est et,50,Euro,1948.9,credit card,out for delivery,Faro
+445566,98765,01/12/2025,beauty products,morbi sem mauris,34,Krona,53.77,Cash on Delivery,out for delivery,Säffle
+24680,24680,03/17/2026,clothing,enim leo rhoncus,91,Euro,1977.5,credit card,in transit,Caen
+13579,24680,08/22/2025,sports equipment,montes nascetur ridiculus,79,Loti,1606.61,Cash on Delivery,in transit,Butha-Buthe
+112233,24680,12/27/2025,electronics,ultrices vel augue,8,Ruble,998.56,PayPal,in transit,Sosnovo-Ozerskoye
+24680,67890,03/29/2026,sports equipment,id sapien in,39,Peso,1462.24,Cash on Delivery,out for delivery,Mat-i
+67890,67890,04/07/2025,sports equipment,hac habitasse platea,7,Rupiah,1474.27,credit card,delivered,Krajan
+13579,98765,01/18/2026,electronics,elit sodales scelerisque,89,Marka,1858.66,PayPal,delivered,Mrkonjić Grad
+987654,24680,06/05/2026,home decor,tincidunt ante vel,25,Shekel,311.3,Cash on Delivery,delivered,Khallat Ḩamāmah
+24680,98765,04/06/2025,sports equipment,felis ut at,75,Peso,57.97,PayPal,out for delivery,Cantoria
+445566,67890,03/04/2025,home decor,pellentesque ultrices mattis,100,Peso,1342.4,PayPal,in transit,La Loma
+13579,12345,07/22/2026,beauty products,libero nullam sit,36,Real,825.48,PayPal,in transit,Conceição da Feira
+24680,54321,02/07/2025,beauty products,turpis sed ante,43,Rial,702.19,PayPal,in transit,Al Khafjī
+54321,98765,10/26/2025,home decor,dictumst aliquam augue,41,Rupiah,1505.61,Cash on Delivery,in transit,Witihama
+13579,24680,04/15/2025,home decor,nulla elit ac,67,Peso,975.68,PayPal,out for delivery,Lourdes
+13579,24680,06/09/2025,home decor,pulvinar lobortis est,5,Yuan Renminbi,1422.82,Cash on Delivery,out for delivery,Lingdong
+112233,12345,04/10/2025,electronics,varius nulla facilisi,12,Koruna,1779.14,PayPal,out for delivery,Vroutek
+112233,12345,01/19/2025,sports equipment,in hac habitasse,33,Yuan Renminbi,1650.16,Cash on Delivery,out for delivery,Beigong
+987654,12345,06/21/2025,sports equipment,nulla tellus in,72,Rupiah,318.89,PayPal,delivered,Pakuwon
+24680,54321,08/22/2025,clothing,magnis dis parturient,89,Yuan Renminbi,1443.23,PayPal,delivered,Longwantun
+13579,12345,05/01/2025,home decor,ante ipsum primis,20,Zloty,1385.6,credit card,delivered,Mielec
+54321,98765,06/22/2025,clothing,vulputate ut ultrices,42,Peso,1813.41,credit card,in transit,La Argentina
+24680,24680,09/14/2025,clothing,semper est quam,39,Yuan Renminbi,609.49,credit card,in transit,Bailiang
+54321,12345,08/30/2025,clothing,venenatis lacinia aenean,54,Ruble,826.76,PayPal,in transit,Samara
+445566,12345,04/27/2026,home decor,in consequat ut,43,Euro,1782.09,Cash on Delivery,delivered,Marseille
+987654,98765,12/09/2025,electronics,erat id mauris,82,Euro,1647.51,credit card,out for delivery,Ourense
+13579,24680,11/20/2026,clothing,ultricies eu nibh,42,Rupiah,717.21,credit card,in transit,Karangwungu Lor
+778899,67890,05/19/2025,sports equipment,mi pede malesuada,39,Yuan Renminbi,655.08,Cash on Delivery,in transit,Huangmao
+13579,24680,10/08/2025,electronics,vulputate ut ultrices,78,Yuan Renminbi,290.78,PayPal,in transit,Hexi
+98765,98765,02/14/2025,home decor,aenean auctor gravida,31,Ruble,1100.05,credit card,out for delivery,Dal’neye Konstantinovo
+12345,12345,06/17/2026,beauty products,duis mattis egestas,17,Yuan Renminbi,1329.55,credit card,out for delivery,Baoji
+54321,98765,02/05/2025,home decor,ipsum integer a,31,Euro,916.45,Cash on Delivery,delivered,Aldeia do Bispo
+98765,67890,08/08/2025,sports equipment,lobortis est phasellus,48,Zloty,1444.13,PayPal,in transit,Werbkowice
+98765,24680,12/13/2025,home decor,pulvinar sed nisl,96,Rupiah,247.55,PayPal,in transit,Cidima
+112233,24680,10/16/2025,home decor,auctor sed tristique,93,Krona,323.07,Cash on Delivery,out for delivery,Helsingborg
+987654,67890,01/11/2025,home decor,dui vel nisl,65,Real,607.72,credit card,delivered,Mogi Guaçu
+13579,24680,07/20/2026,clothing,sagittis dui vel,100,Peso,807.54,PayPal,delivered,La Soledad
+13579,98765,09/11/2025,beauty products,nulla suspendisse potenti,16,Baht,572.21,PayPal,delivered,Taling Chan
+54321,24680,10/02/2026,electronics,adipiscing lorem vitae,12,Peso,752.91,PayPal,in transit,Capissayan Sur
+112233,12345,07/21/2026,home decor,posuere nonummy integer,83,Real,1338.09,PayPal,out for delivery,Costa Rica
+778899,24680,11/22/2025,sports equipment,nisi at nibh,79,Euro,1788.72,PayPal,out for delivery,Maisons-Laffitte
+445566,12345,09/28/2025,home decor,habitasse platea dictumst,71,Yuan Renminbi,1746.74,PayPal,in transit,Yishan
+987654,12345,06/27/2026,beauty products,odio justo sollicitudin,78,Rupiah,759.86,PayPal,delivered,Dukuh Kaler
+778899,98765,12/10/2025,beauty products,nisl venenatis lacinia,8,Zloty,1571.58,credit card,in transit,Rokiciny
+778899,98765,04/03/2026,clothing,in leo maecenas,100,Ruble,254.42,Cash on Delivery,delivered,Engel’s
+98765,67890,12/15/2025,beauty products,ipsum praesent blandit,16,Rupiah,1980.23,credit card,in transit,Winangun
+778899,54321,12/03/2026,beauty products,potenti in eleifend,1,Yuan Renminbi,601.55,credit card,delivered,Zijin
+987654,12345,10/11/2025,sports equipment,etiam pretium iaculis,92,Zloty,801.9,Cash on Delivery,out for delivery,Białołeka
+778899,24680,07/18/2025,clothing,pretium quis lectus,40,Rupiah,113.85,credit card,in transit,Pesek
+13579,12345,01/25/2025,sports equipment,mauris laoreet ut,7,Ruble,442.92,Cash on Delivery,delivered,Turan
+778899,24680,11/25/2026,electronics,neque libero convallis,56,Rupiah,710.0,Cash on Delivery,delivered,Tawangsari
+67890,54321,10/19/2026,home decor,at diam nam,58,Rupiah,160.59,Cash on Delivery,delivered,Cisalakdesa
+12345,24680,02/16/2025,electronics,ligula nec sem,38,Peso,1779.72,Cash on Delivery,delivered,Sibulan
+67890,98765,12/02/2025,beauty products,justo sit amet,24,Yuan Renminbi,1482.74,PayPal,in transit,Pucheng
+67890,67890,08/28/2025,electronics,dictumst aliquam augue,85,Zloty,1067.94,PayPal,out for delivery,Biały Bór
+24680,54321,09/10/2025,sports equipment,lacinia nisi venenatis,10,Hryvnia,1463.76,credit card,delivered,Novovasylivka
+778899,24680,06/19/2026,clothing,nullam porttitor lacus,70,Euro,370.05,PayPal,out for delivery,Gaïtánion
+24680,98765,06/13/2026,beauty products,tortor risus dapibus,18,Dollar,487.37,Cash on Delivery,out for delivery,Indianapolis
+67890,24680,09/24/2026,clothing,justo morbi ut,92,Dong,104.82,Cash on Delivery,in transit,Thành Phố Hạ Long
+987654,24680,06/21/2026,sports equipment,nisi eu orci,26,Dollar,48.72,PayPal,delivered,Amarillo
+13579,67890,09/05/2025,clothing,penatibus et magnis,3,Zloty,919.69,PayPal,in transit,Łętownia
+24680,67890,10/11/2026,electronics,nulla nunc purus,67,Ruble,1311.07,Cash on Delivery,in transit,Ivanovskoye
+112233,98765,07/16/2025,clothing,tempus semper est,81,Euro,307.08,PayPal,out for delivery,Cabouco
+987654,24680,01/04/2025,home decor,id massa id,43,Dollar,1712.41,PayPal,delivered,Norfolk County
+24680,24680,05/16/2025,clothing,lacus morbi sem,84,Euro,1756.78,PayPal,in transit,Banho e Carvalhosa
+12345,54321,05/20/2026,sports equipment,dui vel sem,26,Hryvnia,1487.46,credit card,delivered,Yasynuvata
+98765,98765,05/29/2025,sports equipment,ultrices enim lorem,70,Ruble,341.3,credit card,in transit,Verkhniy Mamon
+54321,12345,11/24/2026,electronics,vestibulum quam sapien,15,Yuan Renminbi,71.11,PayPal,delivered,Situ
+67890,98765,08/02/2026,home decor,sit amet nulla,61,Koruna,939.37,Cash on Delivery,out for delivery,Bzenec
+445566,24680,11/30/2025,beauty products,aliquam convallis nunc,80,Yuan Renminbi,1324.53,credit card,out for delivery,Luyi
+98765,54321,06/21/2026,sports equipment,vel lectus in,99,Krone,1176.12,PayPal,delivered,Larvik
+987654,12345,11/21/2026,sports equipment,imperdiet sapien urna,7,Afghani,1752.47,PayPal,out for delivery,Injīl
+13579,98765,07/12/2025,electronics,vivamus metus arcu,100,Lempira,367.66,PayPal,in transit,Cerro Blanco
+987654,98765,08/28/2026,clothing,odio justo sollicitudin,30,Koruna,1966.08,PayPal,out for delivery,Smiřice
+445566,54321,05/06/2025,clothing,orci vehicula condimentum,91,Yuan Renminbi,489.52,Cash on Delivery,in transit,Huangwei
+67890,54321,05/08/2026,clothing,mi in porttitor,65,Euro,1100.02,Cash on Delivery,out for delivery,Herne
+778899,98765,05/26/2025,beauty products,eros suspendisse accumsan,72,Yuan Renminbi,1687.4,PayPal,delivered,Zhonghe
+24680,67890,08/02/2026,beauty products,rhoncus aliquam lacus,90,Ruble,1036.18,Cash on Delivery,out for delivery,Gorbatov
+24680,24680,11/10/2026,sports equipment,ut odio cras,55,Yuan Renminbi,656.46,Cash on Delivery,in transit,Shiliting
+112233,24680,07/21/2025,sports equipment,ridiculus mus etiam,94,Shekel,1969.02,PayPal,out for delivery,Banī Suhaylā
+54321,12345,09/19/2025,home decor,duis faucibus accumsan,73,Won,1093.8,Cash on Delivery,in transit,Kapsan-ŭp
+98765,24680,07/04/2025,home decor,tempus vel pede,57,Dinar,1109.46,PayPal,out for delivery,Gharyan
+54321,12345,10/25/2026,home decor,porttitor id consequat,98,Euro,45.38,PayPal,in transit,Chóra
+12345,12345,11/16/2026,home decor,sagittis sapien cum,91,Franc,1238.64,PayPal,delivered,Tengrela
+445566,54321,02/23/2025,home decor,mauris morbi non,73,Ruble,94.46,PayPal,delivered,Tabaga
+24680,12345,12/05/2025,sports equipment,dolor sit amet,18,Ruble,132.64,PayPal,in transit,Shchigry
+112233,67890,10/14/2025,beauty products,vivamus vel nulla,65,Naira,1089.27,Cash on Delivery,delivered,Igbor
+445566,67890,05/30/2025,home decor,donec dapibus duis,57,Rupiah,1693.97,PayPal,in transit,Belopa
+54321,67890,06/18/2025,sports equipment,erat volutpat in,90,Rupiah,721.86,Cash on Delivery,out for delivery,Bagangan
+112233,67890,05/07/2025,beauty products,nulla ultrices aliquet,89,Yuan Renminbi,1255.75,PayPal,in transit,Beiyuan
+987654,12345,02/09/2025,electronics,duis consequat dui,79,Dollar,118.23,credit card,in transit,Bindura
+445566,12345,04/29/2026,sports equipment,sem sed sagittis,36,Real,1144.33,Cash on Delivery,delivered,Limoeiro do Ajuru
+13579,24680,11/06/2025,sports equipment,pellentesque viverra pede,74,Rupiah,1374.49,PayPal,in transit,Lurut
+24680,54321,09/30/2025,clothing,semper est quam,83,Pula,157.93,PayPal,delivered,Mogapinyana
+24680,98765,11/07/2025,beauty products,ac leo pellentesque,38,Real,701.13,credit card,out for delivery,Sarandi
+54321,12345,03/03/2026,sports equipment,natoque penatibus et,59,Krona,394.94,Cash on Delivery,delivered,Solna
+67890,98765,09/09/2025,electronics,nisi vulputate nonummy,23,Euro,1520.68,Cash on Delivery,out for delivery,Lons-le-Saunier
+987654,12345,04/27/2025,clothing,pulvinar lobortis est,76,Euro,580.09,PayPal,delivered,München
+987654,54321,03/31/2026,home decor,ut massa volutpat,9,Yuan Renminbi,1610.45,credit card,delivered,Song’ao
+67890,12345,10/09/2025,clothing,maecenas pulvinar lobortis,6,Zloty,1096.17,Cash on Delivery,out for delivery,Pszczyna
+24680,12345,03/20/2025,beauty products,ac neque duis,60,Yen,555.29,PayPal,out for delivery,Hayama
+67890,67890,12/01/2026,sports equipment,aenean fermentum donec,6,Peso,96.7,credit card,in transit,Tambulig
+987654,54321,03/04/2026,home decor,tincidunt lacus at,92,Rupiah,1574.76,Cash on Delivery,delivered,Lukrejo
+778899,12345,12/21/2025,electronics,orci mauris lacinia,49,Hryvnia,1588.7,PayPal,out for delivery,Ivano-Frankove
+98765,98765,02/23/2026,electronics,amet nunc viverra,79,Zloty,215.27,PayPal,in transit,Korsze
+98765,54321,07/10/2026,clothing,suspendisse potenti nullam,12,Euro,967.92,PayPal,delivered,Paris 14
+12345,67890,01/05/2025,home decor,blandit lacinia erat,54,Rial,1871.68,Cash on Delivery,in transit,Sayḩūt
+13579,67890,09/09/2026,sports equipment,eget massa tempor,2,Euro,1046.82,credit card,delivered,Insua
+13579,12345,08/09/2026,electronics,convallis eget eleifend,6,Franc,1206.26,PayPal,delivered,Massenya
+12345,98765,06/17/2026,beauty products,in sapien iaculis,17,Sol,1850.59,Cash on Delivery,out for delivery,Trinidad
+54321,24680,06/18/2025,beauty products,leo odio porttitor,25,Dollar,1416.95,Cash on Delivery,out for delivery,Portmore
+24680,67890,11/14/2026,sports equipment,pretium iaculis justo,25,Yuan Renminbi,80.27,credit card,out for delivery,Fenglin
+54321,67890,04/22/2026,sports equipment,amet cursus id,22,Rand,581.66,Cash on Delivery,in transit,Lydenburg
+112233,12345,12/10/2026,sports equipment,sed interdum venenatis,79,Peso,779.48,credit card,delivered,Barranqueras
+778899,98765,07/03/2025,beauty products,tristique est et,70,Sol,843.58,PayPal,out for delivery,Cayara
+54321,24680,03/04/2025,beauty products,viverra eget congue,37,Real,486.53,PayPal,out for delivery,Lins
+987654,67890,11/13/2026,beauty products,sagittis dui vel,91,Hryvnia,865.81,Cash on Delivery,out for delivery,Tsybulevka
+112233,12345,02/04/2025,sports equipment,accumsan odio curabitur,59,Taka,1791.29,Cash on Delivery,delivered,Maulavi Bāzār
+67890,24680,12/14/2025,home decor,orci luctus et,9,Rupiah,1193.94,credit card,out for delivery,Nuasepu
+987654,54321,06/01/2026,home decor,mauris non ligula,9,Bolivar,665.81,credit card,delivered,Higuerote
+12345,54321,10/23/2025,home decor,eleifend pede libero,38,Zloty,153.36,PayPal,out for delivery,Grzybowa Góra
+24680,67890,06/05/2025,sports equipment,erat curabitur gravida,28,Peso,762.54,credit card,out for delivery,San Jacinto
+67890,98765,05/15/2025,home decor,vel enim sit,44,Dollar,1468.07,Cash on Delivery,out for delivery,Chateaubelair
+987654,24680,09/28/2025,sports equipment,sit amet diam,54,Rupiah,1700.8,credit card,delivered,Klau
+778899,24680,07/01/2025,sports equipment,vivamus metus arcu,1,Rupiah,800.63,PayPal,in transit,Kubang
+778899,24680,01/27/2026,home decor,libero convallis eget,16,Hryvnia,1686.95,credit card,delivered,Polonne
+98765,54321,11/27/2025,clothing,suspendisse potenti nullam,1,Rupiah,991.47,Cash on Delivery,delivered,Kembang
+445566,12345,08/05/2025,beauty products,etiam justo etiam,80,Pound,1662.1,Cash on Delivery,in transit,Abū Tīj
+445566,12345,06/15/2026,sports equipment,ipsum primis in,43,Shekel,1300.06,PayPal,out for delivery,Qalqīlyah
+987654,67890,02/07/2025,clothing,lacus morbi quis,18,Rupiah,1271.99,PayPal,out for delivery,Gunungpeundeuy
+54321,54321,10/23/2025,electronics,turpis sed ante,83,Rial,1728.82,Cash on Delivery,in transit,Ibrā’
+54321,54321,06/23/2025,sports equipment,lacinia erat vestibulum,83,Peso,735.64,Cash on Delivery,out for delivery,Chimbas
+13579,67890,10/11/2025,clothing,placerat ante nulla,1,Rupiah,345.08,credit card,delivered,Kepel
+54321,54321,07/27/2025,beauty products,id sapien in,77,Dollar,731.19,Cash on Delivery,in transit,Orlando
+24680,24680,10/27/2026,clothing,ridiculus mus vivamus,5,Yuan Renminbi,1265.5,PayPal,out for delivery,Xianxiang
+987654,54321,01/01/2025,sports equipment,potenti nullam porttitor,39,Rupiah,1572.38,PayPal,out for delivery,Mujur
+987654,12345,07/23/2026,sports equipment,semper est quam,53,Ringgit,692.88,PayPal,delivered,Melaka
+112233,12345,09/06/2026,sports equipment,faucibus orci luctus,30,Rupiah,1526.58,Cash on Delivery,delivered,Cilolongokan
+67890,12345,04/03/2025,clothing,libero convallis eget,94,Euro,1555.68,Cash on Delivery,out for delivery,Kiuruvesi
+98765,98765,01/17/2025,home decor,platea dictumst morbi,65,Baht,1065.06,Cash on Delivery,delivered,Nang Rong
+13579,67890,01/22/2025,beauty products,pede venenatis non,88,Rupiah,1180.48,PayPal,out for delivery,Hantara
+12345,24680,01/16/2025,sports equipment,vestibulum ante ipsum,60,Yuan Renminbi,420.31,credit card,delivered,Yanjiang
+112233,12345,09/17/2026,clothing,porta volutpat quam,29,Ruble,217.29,Cash on Delivery,in transit,Dalmatovo
+67890,12345,11/01/2026,home decor,risus dapibus augue,92,Lempira,942.04,PayPal,out for delivery,Florida
+12345,67890,03/13/2026,home decor,hac habitasse platea,84,Yuan Renminbi,408.89,Cash on Delivery,out for delivery,Namling
+98765,12345,06/03/2025,clothing,curae mauris viverra,46,Krona,1737.75,PayPal,delivered,Heby
+54321,12345,03/23/2026,home decor,non mi integer,89,Dollar,198.62,credit card,out for delivery,Roanoke
+13579,54321,01/21/2025,beauty products,ac tellus semper,64,Euro,261.38,Cash on Delivery,in transit,Sabugueiro
+67890,67890,08/06/2025,sports equipment,odio curabitur convallis,44,Dollar,1608.4,credit card,in transit,Pittsburgh
+778899,12345,10/05/2025,clothing,dictumst morbi vestibulum,86,Yuan Renminbi,1653.5,credit card,out for delivery,Chaoyang
+24680,54321,09/14/2026,electronics,porttitor id consequat,53,Ruble,634.15,PayPal,delivered,Nevel’
+13579,24680,10/12/2025,electronics,dui luctus rutrum,36,Ruble,48.33,Cash on Delivery,in transit,Shabel’skoye
+24680,12345,11/21/2025,electronics,in tempus sit,16,Peso,49.4,credit card,in transit,Antagan Segunda
+987654,67890,10/21/2025,sports equipment,interdum in ante,66,Tugrik,1635.59,PayPal,delivered,Eg
+67890,12345,10/19/2026,sports equipment,donec dapibus duis,7,Yen,1930.26,Cash on Delivery,delivered,Utsunomiya-shi
+98765,12345,06/09/2025,electronics,at feugiat non,45,Peso,1632.25,Cash on Delivery,delivered,Pajo
+987654,24680,04/08/2026,clothing,eu est congue,36,Yuan Renminbi,517.7,credit card,delivered,Houba
+67890,54321,01/07/2026,beauty products,orci luctus et,47,Zloty,782.46,Cash on Delivery,in transit,Sypniewo
+54321,54321,12/16/2026,sports equipment,blandit nam nulla,58,Peso,1154.54,credit card,out for delivery,Pital
+54321,24680,05/26/2026,home decor,lectus pellentesque eget,86,Franc,1668.44,Cash on Delivery,out for delivery,Agadez
+13579,67890,02/14/2026,clothing,nam tristique tortor,13,Yuan Renminbi,1177.13,Cash on Delivery,in transit,Dingshan
+12345,24680,02/13/2025,sports equipment,tempus vivamus in,24,Yuan Renminbi,1977.68,PayPal,in transit,Longquan
+67890,12345,11/08/2025,sports equipment,ut erat curabitur,68,Euro,941.73,credit card,in transit,Lille
+98765,67890,07/30/2026,home decor,erat curabitur gravida,9,Dollar,1275.19,Cash on Delivery,delivered,Shreveport
+445566,12345,03/17/2026,sports equipment,consequat lectus in,70,Rupiah,1828.25,PayPal,delivered,Tundagan
+778899,24680,12/25/2026,sports equipment,tortor risus dapibus,68,Rupiah,692.96,PayPal,out for delivery,Pulorejo
+112233,67890,10/30/2025,electronics,dapibus dolor vel,84,Euro,1064.22,Cash on Delivery,out for delivery,Vinkkilä
+778899,24680,08/30/2025,sports equipment,elementum ligula vehicula,25,Ruble,450.15,Cash on Delivery,in transit,Vetluzhskiy
+24680,54321,04/30/2025,beauty products,eget tincidunt eget,92,Rupiah,836.95,PayPal,out for delivery,Mliwang
+54321,54321,12/23/2025,electronics,vestibulum aliquet ultrices,99,Euro,260.92,PayPal,delivered,Fteliá
+12345,98765,03/22/2026,beauty products,condimentum curabitur in,17,Ruble,1678.82,credit card,out for delivery,Admiralteisky
+112233,12345,03/31/2025,home decor,integer ac leo,77,Guilder,420.22,PayPal,in transit,Oranjestad
+67890,54321,06/12/2025,home decor,blandit ultrices enim,13,Baht,263.13,credit card,delivered,Hang Dong
+24680,24680,12/11/2026,sports equipment,elementum pellentesque quisque,81,Real,74.31,Cash on Delivery,delivered,Ipiaú
+13579,24680,05/29/2025,home decor,arcu sed augue,62,Metical,1442.24,Cash on Delivery,out for delivery,Quelimane
+98765,67890,04/28/2026,clothing,mattis pulvinar nulla,50,Hryvnia,659.19,PayPal,out for delivery,Ulanov
+112233,12345,11/13/2026,home decor,nec nisi volutpat,85,Dollar,1909.05,credit card,delivered,Pittsburgh
+12345,54321,02/11/2025,sports equipment,faucibus cursus urna,81,Zloty,224.52,PayPal,out for delivery,Stanowice
+98765,67890,12/10/2025,home decor,duis bibendum felis,98,Yuan Renminbi,1530.16,Cash on Delivery,delivered,Kangxung
+445566,12345,02/03/2025,sports equipment,neque vestibulum eget,89,Dollar,1431.19,credit card,delivered,Decatur
+112233,24680,07/18/2026,clothing,diam nam tristique,26,Pound,929.68,credit card,delivered,Newton
+54321,12345,07/07/2026,clothing,donec quis orci,78,Euro,449.4,PayPal,in transit,Porta
+112233,54321,09/04/2026,sports equipment,tincidunt lacus at,23,Dollar,31.49,credit card,out for delivery,Buffalo
+98765,54321,09/11/2025,sports equipment,suspendisse potenti cras,31,Lev,1930.09,credit card,delivered,Byala
+67890,12345,09/21/2026,sports equipment,viverra pede ac,38,Peso,1158.17,PayPal,delivered,Ciudad Bolívar
+13579,98765,08/01/2025,beauty products,nulla facilisi cras,59,Rupiah,892.79,credit card,in transit,Gununggoong
+112233,54321,11/24/2026,sports equipment,justo lacinia eget,15,Dollar,402.0,Cash on Delivery,in transit,Skatepark
+13579,54321,05/22/2025,sports equipment,penatibus et magnis,19,Euro,1857.05,PayPal,in transit,Paris La Défense
+987654,24680,02/07/2026,home decor,nisl nunc nisl,51,Dollar,45.87,Cash on Delivery,delivered,Drummondville
+24680,54321,12/03/2025,electronics,eget elit sodales,4,Franc,1310.55,Cash on Delivery,delivered,Banyo
+13579,12345,04/09/2026,electronics,justo lacinia eget,85,Krona,1183.53,credit card,out for delivery,Vallentuna
+12345,12345,11/08/2025,sports equipment,quam pharetra magna,95,Yuan Renminbi,1475.16,PayPal,delivered,Gengma
+778899,24680,06/02/2026,sports equipment,non velit donec,10,Zloty,1980.91,PayPal,out for delivery,Dębowa Łąka
+778899,67890,08/01/2026,clothing,nulla pede ullamcorper,87,Euro,1927.97,Cash on Delivery,delivered,Sobreda
+987654,24680,09/02/2025,electronics,nisl duis bibendum,79,Peso,797.42,PayPal,in transit,Maceo
+54321,54321,10/18/2026,clothing,morbi sem mauris,92,Rupiah,1340.43,Cash on Delivery,in transit,Cijapar
+67890,98765,05/17/2026,clothing,nunc proin at,94,Euro,546.66,credit card,out for delivery,Vigo
+445566,67890,01/31/2025,beauty products,viverra diam vitae,94,Peso,1564.1,Cash on Delivery,in transit,Santa Maria
+67890,98765,03/17/2026,home decor,quam sollicitudin vitae,57,Yuan Renminbi,39.23,Cash on Delivery,out for delivery,Bijie
+445566,24680,06/07/2026,clothing,pellentesque ultrices mattis,3,Krona,824.34,credit card,delivered,Örnsköldsvik
+112233,24680,11/08/2026,clothing,in tempor turpis,39,Shilling,920.88,Cash on Delivery,in transit,Ngerengere
+12345,98765,07/08/2026,beauty products,ac diam cras,38,Euro,1975.08,PayPal,delivered,Yvetot
+12345,67890,04/30/2026,home decor,lorem ipsum dolor,47,Peso,991.41,credit card,out for delivery,Himensulan
+778899,98765,06/04/2025,electronics,pede ullamcorper augue,46,Dollar,1679.24,credit card,in transit,Saint-Bruno-de-Guigues
+987654,54321,11/17/2025,beauty products,luctus et ultrices,45,Euro,1502.95,credit card,in transit,Montbéliard
+778899,12345,09/07/2025,home decor,donec posuere metus,30,Rupiah,1122.9,PayPal,delivered,Cigintung
+112233,12345,11/19/2026,sports equipment,integer tincidunt ante,55,Yuan Renminbi,966.99,Cash on Delivery,delivered,Shuibatang
+98765,12345,02/20/2025,sports equipment,rutrum nulla nunc,78,Ruble,219.99,credit card,in transit,Leninsk
+98765,67890,05/24/2025,sports equipment,volutpat quam pede,55,Krona,1917.6,Cash on Delivery,in transit,Göteborg
+112233,98765,07/13/2025,home decor,cum sociis natoque,23,Rupiah,1565.13,Cash on Delivery,out for delivery,Dalamdesa Kalapadua
+67890,54321,07/16/2025,sports equipment,sodales scelerisque mauris,11,Yuan Renminbi,600.8,credit card,in transit,Guotan
+98765,12345,07/08/2025,clothing,maecenas tristique est,77,Yuan Renminbi,1343.32,credit card,out for delivery,Leifeng
+112233,98765,08/25/2025,sports equipment,quis orci eget,94,Yuan Renminbi,1457.57,Cash on Delivery,in transit,Fanrong
+12345,98765,08/18/2025,sports equipment,in faucibus orci,84,Euro,1875.62,PayPal,out for delivery,Sérifos
+778899,54321,08/26/2025,beauty products,sodales scelerisque mauris,78,Yuan Renminbi,559.81,credit card,in transit,Jiangnan
+987654,24680,02/15/2026,electronics,vel augue vestibulum,32,Dollar,1298.62,PayPal,delivered,Chambly
+112233,12345,06/07/2026,electronics,cubilia curae mauris,17,Yuan Renminbi,240.01,credit card,out for delivery,Dalang
+987654,54321,02/07/2026,sports equipment,molestie hendrerit at,92,Rupiah,868.66,credit card,delivered,Senggreng
+12345,54321,03/05/2025,electronics,maecenas tincidunt lacus,3,Yuan Renminbi,751.61,Cash on Delivery,in transit,Dayan
+13579,24680,04/17/2025,sports equipment,sit amet sapien,62,Rupiah,187.28,credit card,out for delivery,Klumbu
+98765,54321,12/02/2026,sports equipment,quis justo maecenas,89,Colon,1251.32,credit card,out for delivery,San Vicente de Moravia
+445566,54321,07/28/2026,clothing,orci eget orci,50,Rupiah,259.24,Cash on Delivery,out for delivery,Sangiang
+54321,67890,07/14/2025,home decor,ultrices posuere cubilia,5,Peso,1434.29,PayPal,delivered,Villa Bisonó
+24680,98765,05/26/2025,home decor,lacinia nisi venenatis,32,Litas,489.94,PayPal,in transit,Žiežmariai
+13579,98765,02/18/2025,sports equipment,morbi non lectus,27,Rial,1086.34,PayPal,delivered,Mahābād
+24680,54321,09/05/2025,clothing,proin eu mi,50,Dollar,1429.06,credit card,delivered,Phoenix
+54321,54321,04/01/2026,clothing,odio consequat varius,78,Franc,1450.15,Cash on Delivery,delivered,Koumra
+112233,12345,07/25/2026,sports equipment,feugiat et eros,6,Euro,1727.87,PayPal,out for delivery,Cimo de Vila
+24680,67890,12/07/2026,home decor,justo morbi ut,45,Bolivar,1640.04,credit card,delivered,La Esmeralda
+987654,54321,08/18/2025,beauty products,etiam pretium iaculis,17,Yuan Renminbi,425.47,Cash on Delivery,delivered,Caihua
+112233,67890,12/13/2025,home decor,in libero ut,90,Yuan Renminbi,490.74,PayPal,out for delivery,Zhishan
+445566,67890,04/18/2026,clothing,ut erat id,22,Krona,1299.95,credit card,delivered,Ystad
+12345,98765,05/26/2026,home decor,morbi odio odio,37,Yuan Renminbi,177.13,PayPal,delivered,Maoshan
+12345,54321,08/24/2025,sports equipment,sollicitudin vitae consectetuer,7,Euro,674.22,PayPal,in transit,Granja do Tedo
+987654,54321,01/03/2026,sports equipment,vestibulum velit id,44,Peso,843.26,credit card,in transit,Huerta Grande
+24680,24680,06/30/2026,electronics,posuere metus vitae,9,Yuan Renminbi,1352.99,Cash on Delivery,out for delivery,Chaihu
+24680,12345,12/29/2026,home decor,turpis enim blandit,42,Yen,28.1,Cash on Delivery,out for delivery,Ōno-hara
+112233,12345,09/15/2026,clothing,nec molestie sed,28,Krona,1575.09,Cash on Delivery,delivered,Uppsala
+13579,54321,08/17/2025,beauty products,lorem vitae mattis,29,Rupee,1503.84,Cash on Delivery,delivered,Gampola
+12345,98765,03/24/2026,sports equipment,pellentesque ultrices phasellus,92,Yuan Renminbi,1750.93,PayPal,out for delivery,Fucun
+445566,12345,07/17/2025,sports equipment,natoque penatibus et,10,Rupiah,547.25,credit card,in transit,Bakunase
+778899,12345,01/24/2025,electronics,pede posuere nonummy,1,Shekel,258.09,credit card,delivered,Qalqīlyah
+112233,12345,12/14/2026,home decor,nullam porttitor lacus,70,Yuan Renminbi,1920.38,credit card,delivered,Dongqiao
+54321,67890,07/16/2026,sports equipment,tellus nisi eu,43,Yuan Renminbi,626.2,PayPal,in transit,Liangbing
+13579,24680,04/27/2026,sports equipment,vel enim sit,35,Peso,1684.32,Cash on Delivery,out for delivery,Lupon
+778899,24680,10/12/2026,home decor,luctus et ultrices,78,Franc,1758.9,Cash on Delivery,in transit,Mavingouni
+445566,24680,04/19/2026,home decor,orci luctus et,57,Ruble,876.44,Cash on Delivery,out for delivery,Suzëmka
+112233,54321,02/11/2025,home decor,dapibus duis at,48,Ruble,1064.61,Cash on Delivery,delivered,Tikhoretsk
+13579,24680,02/18/2026,electronics,montes nascetur ridiculus,23,Ruble,129.82,Cash on Delivery,delivered,Dubki
+54321,98765,07/27/2025,beauty products,justo nec condimentum,87,Dollar,836.1,PayPal,out for delivery,Dili
+98765,54321,08/19/2025,beauty products,leo maecenas pulvinar,75,Euro,1057.8,PayPal,out for delivery,Clermont-Ferrand
+987654,98765,09/20/2026,sports equipment,luctus rutrum nulla,30,Rupiah,1316.65,Cash on Delivery,delivered,Cigintung
+778899,12345,03/03/2025,electronics,proin leo odio,92,Ruble,945.58,Cash on Delivery,in transit,Magan
+98765,67890,06/01/2025,clothing,donec ut dolor,78,Yuan Renminbi,1549.09,PayPal,in transit,Huansheng
+67890,67890,09/11/2025,clothing,orci pede venenatis,4,Euro,129.99,credit card,out for delivery,La Rochelle
+445566,12345,10/19/2025,sports equipment,faucibus orci luctus,2,Dollar,383.66,PayPal,out for delivery,Lac-Brome
+98765,24680,03/07/2026,clothing,vel nulla eget,96,Yuan Renminbi,1711.33,credit card,in transit,Xiaoweizhai
+12345,98765,12/27/2025,beauty products,dolor sit amet,32,Euro,1991.39,Cash on Delivery,out for delivery,Schifflange
+112233,54321,03/21/2025,clothing,erat fermentum justo,32,Ruble,588.81,PayPal,delivered,Novozavidovskiy
+13579,24680,06/25/2026,electronics,pede morbi porttitor,10,Zloty,408.93,credit card,in transit,Niwiska
+778899,98765,02/07/2026,home decor,convallis nulla neque,90,Euro,737.21,PayPal,out for delivery,Lamas
+98765,54321,07/09/2026,electronics,sociis natoque penatibus,43,Yuan Renminbi,717.77,credit card,in transit,Dongshan
+54321,12345,02/20/2025,electronics,potenti cras in,12,Dollar,1380.62,credit card,in transit,Varennes
+112233,24680,12/29/2025,electronics,vivamus vel nulla,6,Franc,1852.75,PayPal,delivered,Kabalo
+13579,12345,05/29/2025,beauty products,malesuada in imperdiet,63,Real,1776.9,credit card,out for delivery,Brejo Santo
+987654,67890,06/17/2025,home decor,sapien urna pretium,73,Peso,557.15,credit card,delivered,Lumatil
+987654,12345,07/31/2026,sports equipment,porttitor pede justo,85,Euro,1214.32,credit card,delivered,Štore
+54321,12345,02/01/2025,clothing,nullam molestie nibh,95,Yuan Renminbi,1140.08,Cash on Delivery,out for delivery,Huangqiao
+54321,67890,01/12/2025,sports equipment,augue vestibulum rutrum,26,Zloty,932.91,credit card,in transit,Tomaszów Lubelski
+778899,54321,03/19/2026,clothing,nulla pede ullamcorper,71,Dalasi,848.28,PayPal,out for delivery,Nyamanari
+13579,54321,03/23/2026,home decor,amet eros suspendisse,43,Dram,1131.74,PayPal,delivered,Haghartsin
+54321,54321,01/15/2026,home decor,orci nullam molestie,9,Manat,470.09,credit card,delivered,Biny Selo
+778899,12345,01/20/2026,home decor,eget vulputate ut,90,Peso,361.88,Cash on Delivery,delivered,Campo de la Cruz
+112233,67890,06/15/2026,sports equipment,rhoncus aliquet pulvinar,25,Yuan Renminbi,1037.23,Cash on Delivery,out for delivery,Taoyuan
+112233,12345,09/07/2026,electronics,libero ut massa,85,Zloty,567.36,PayPal,out for delivery,Trablice
+778899,54321,01/17/2025,electronics,mauris eget massa,69,Rial,200.73,credit card,delivered,‘Ibrī
+987654,67890,06/29/2026,beauty products,leo maecenas pulvinar,82,Peso,1690.25,credit card,out for delivery,Glan
+987654,12345,01/19/2026,home decor,ipsum primis in,4,Zloty,1534.61,PayPal,in transit,Skarbimierz Osiedle
+12345,67890,03/05/2025,sports equipment,lectus aliquam sit,75,Yuan Renminbi,379.41,credit card,in transit,Lianxia
+24680,24680,04/23/2025,electronics,pretium iaculis justo,28,Dollar,1001.6,credit card,out for delivery,Chicago
+24680,67890,01/21/2025,sports equipment,dui vel sem,89,Rupiah,659.91,PayPal,delivered,Tunggulsari
+445566,98765,07/01/2026,electronics,in tempus sit,47,Yuan Renminbi,395.39,credit card,delivered,Baisha
+12345,24680,10/16/2026,electronics,volutpat dui maecenas,5,Euro,1932.73,PayPal,in transit,Campo
+67890,98765,09/28/2026,sports equipment,posuere felis sed,75,Koruna,852.11,Cash on Delivery,in transit,Holoubkov
+67890,12345,11/08/2025,sports equipment,ut ultrices vel,32,Yuan Renminbi,81.69,PayPal,out for delivery,Baixi
+987654,98765,01/26/2026,beauty products,primis in faucibus,90,Yuan Renminbi,1224.08,PayPal,delivered,Pingtang
+987654,54321,06/23/2026,electronics,ac tellus semper,63,Ruble,588.78,PayPal,out for delivery,Zharkovskiy
+54321,12345,02/18/2026,home decor,maecenas leo odio,62,Ruble,475.44,Cash on Delivery,in transit,Tyazhinskiy
+13579,98765,12/26/2025,home decor,augue luctus tincidunt,69,Euro,930.41,PayPal,in transit,Shankill
+445566,54321,02/26/2025,sports equipment,tincidunt eget tempus,78,Real,1009.82,Cash on Delivery,delivered,Valença
+24680,54321,11/20/2026,beauty products,in hac habitasse,100,Koruna,1787.72,credit card,in transit,Rajhrad
+987654,67890,05/22/2025,clothing,odio condimentum id,52,Real,1730.43,credit card,out for delivery,Monte Mor
+13579,67890,03/24/2025,sports equipment,risus auctor sed,48,Krona,1631.67,credit card,out for delivery,Jönköping
+13579,54321,09/29/2026,home decor,felis sed interdum,31,Peso,1511.43,credit card,delivered,Manaoag
+67890,98765,08/31/2025,sports equipment,praesent id massa,28,Real,478.65,credit card,in transit,Florianópolis
+112233,54321,08/31/2025,sports equipment,metus aenean fermentum,17,Yuan Renminbi,580.04,credit card,in transit,Erdaobaihe
+67890,12345,01/12/2025,sports equipment,morbi porttitor lorem,31,Baht,631.83,PayPal,in transit,Thai Charoen
+24680,67890,03/11/2025,home decor,at nulla suspendisse,19,Yuan Renminbi,776.59,Cash on Delivery,in transit,Nailung
+778899,67890,09/26/2025,beauty products,congue diam id,33,Dinar,753.94,credit card,in transit,Golubinci
+67890,12345,06/22/2026,electronics,risus praesent lectus,87,Peso,869.77,PayPal,delivered,Cristóbal
+24680,67890,03/27/2026,electronics,ac consequat metus,94,Ruble,1239.3,PayPal,delivered,Volovo
+67890,24680,10/30/2025,electronics,sodales sed tincidunt,92,Peso,1291.8,credit card,out for delivery,Bagong Barrio
+987654,98765,07/11/2025,home decor,a ipsum integer,76,Lek,1350.48,credit card,in transit,Divjakë
+67890,54321,02/17/2025,sports equipment,ultrices posuere cubilia,20,Rupiah,577.49,Cash on Delivery,out for delivery,Sumberagung
+54321,67890,07/01/2025,clothing,semper est quam,19,Yuan Renminbi,801.75,PayPal,delivered,Guancangping
+54321,98765,04/17/2026,sports equipment,in congue etiam,50,Lempira,1681.46,Cash on Delivery,delivered,Peña Blanca
+13579,54321,04/24/2025,beauty products,ut blandit non,15,Yuan Renminbi,1055.79,credit card,out for delivery,Jinshi
+987654,12345,06/06/2026,home decor,enim lorem ipsum,57,Rupee,1462.55,credit card,in transit,Batticaloa
+24680,24680,09/03/2026,electronics,at ipsum ac,60,Peso,1775.51,PayPal,in transit,Soledad
+987654,67890,10/08/2026,home decor,sit amet cursus,6,Yen,1989.79,credit card,out for delivery,Ōme
+778899,24680,08/19/2025,beauty products,eu est congue,3,Guarani,1896.25,credit card,out for delivery,Los Cedrales
+12345,98765,12/09/2026,electronics,etiam faucibus cursus,12,Yuan Renminbi,880.38,credit card,delivered,Xi’an
+67890,24680,05/01/2025,sports equipment,pede ullamcorper augue,96,Rupiah,341.36,PayPal,in transit,Rendeng
+67890,12345,01/16/2025,beauty products,quis turpis sed,47,Dollar,518.91,Cash on Delivery,out for delivery,Pakuranga
+67890,54321,09/02/2025,beauty products,mi integer ac,68,Euro,641.78,PayPal,in transit,Ýpsonas
+13579,24680,08/10/2026,sports equipment,vel nulla eget,92,Yen,1396.22,PayPal,in transit,Takahata
+13579,54321,10/25/2026,beauty products,felis sed interdum,65,Peso,299.01,Cash on Delivery,out for delivery,Tortosa
+778899,24680,04/27/2026,beauty products,dolor vel est,98,Naira,1523.07,credit card,in transit,Lokoja
+445566,24680,10/30/2025,electronics,ipsum primis in,35,Sol,1037.56,Cash on Delivery,delivered,Ocucaje
+445566,24680,02/16/2025,home decor,odio donec vitae,79,Rupiah,1251.64,credit card,delivered,Bojong
+778899,54321,07/05/2025,clothing,volutpat eleifend donec,92,Rupee,1577.21,PayPal,in transit,Kilinochchi
+24680,24680,04/06/2026,sports equipment,sem sed sagittis,88,Rupiah,446.92,PayPal,out for delivery,Bentengjawa
+445566,54321,10/19/2026,beauty products,tempus vel pede,92,Zloty,1526.36,PayPal,out for delivery,Trzemeszno
+24680,98765,07/03/2025,home decor,potenti nullam porttitor,20,Boliviano,1252.28,credit card,out for delivery,Atocha
+12345,12345,01/25/2026,clothing,nulla ac enim,54,Krona,1807.68,PayPal,out for delivery,Katrineholm
+13579,12345,03/27/2026,home decor,blandit ultrices enim,50,Ruble,1875.9,Cash on Delivery,out for delivery,Usman’
+67890,54321,02/01/2026,sports equipment,vestibulum sagittis sapien,52,Yuan Renminbi,146.77,Cash on Delivery,delivered,Longtanping
+54321,98765,05/03/2026,clothing,morbi vestibulum velit,93,Baht,1891.7,Cash on Delivery,delivered,Chai Nat
+98765,12345,03/16/2026,sports equipment,magna bibendum imperdiet,24,Sol,1202.95,credit card,in transit,Maras
+98765,54321,07/30/2025,clothing,morbi ut odio,77,Euro,429.14,PayPal,delivered,Troyes
+987654,98765,03/03/2025,electronics,pharetra magna ac,55,Yuan Renminbi,1041.71,credit card,out for delivery,Lintan Chengguanzhen
+987654,67890,07/09/2026,beauty products,ultrices erat tortor,67,Zloty,941.48,Cash on Delivery,out for delivery,Ćmielów
+54321,54321,10/23/2025,electronics,id sapien in,16,Peso,362.98,credit card,delivered,Cácota
+54321,54321,02/11/2026,beauty products,sed magna at,65,Peso,1302.19,PayPal,delivered,Sabangan
+987654,54321,12/14/2026,home decor,ac diam cras,93,Rupiah,1701.37,credit card,delivered,Oja
+67890,54321,08/31/2025,sports equipment,in purus eu,71,Yuan Renminbi,1312.88,PayPal,delivered,Tumen
+112233,67890,06/22/2025,sports equipment,penatibus et magnis,94,Franc,1355.74,credit card,delivered,Mbanza-Ngungu
+12345,54321,04/12/2025,clothing,magnis dis parturient,30,Yuan Renminbi,986.92,PayPal,out for delivery,Longkou
+112233,12345,12/28/2026,home decor,neque libero convallis,32,Krona,416.08,Cash on Delivery,out for delivery,Motala
+778899,67890,01/11/2026,clothing,aliquam non mauris,80,Peso,217.3,credit card,out for delivery,San José de Miranda
+24680,67890,02/12/2026,beauty products,orci luctus et,11,Somoni,882.74,PayPal,delivered,Bŭstonqal’a
+778899,24680,11/05/2025,sports equipment,ut nunc vestibulum,41,Sol,1528.91,Cash on Delivery,out for delivery,Oropesa
+54321,12345,09/11/2026,home decor,amet nulla quisque,82,Pula,1681.0,PayPal,out for delivery,Moijabana
+445566,67890,02/17/2025,sports equipment,et magnis dis,35,Peso,1616.44,Cash on Delivery,in transit,Bahay Pare
+98765,67890,11/18/2026,sports equipment,platea dictumst etiam,30,Euro,687.47,PayPal,in transit,Schœlcher
+67890,24680,07/03/2026,beauty products,nisl nunc nisl,63,Euro,1554.58,credit card,out for delivery,Woerden
+445566,98765,08/16/2025,home decor,lobortis vel dapibus,19,Ruble,1785.91,PayPal,delivered,Novocherkassk
+778899,54321,02/22/2025,home decor,sapien cursus vestibulum,52,Yuan Renminbi,1787.38,PayPal,delivered,Mengmeng
+54321,67890,03/02/2026,sports equipment,iaculis congue vivamus,2,Dollar,872.85,Cash on Delivery,delivered,Reno
+12345,12345,07/28/2025,clothing,sapien iaculis congue,42,Ruble,728.18,credit card,in transit,Kizema
+13579,24680,07/17/2026,beauty products,sagittis dui vel,19,Hryvnia,722.1,PayPal,delivered,Novoarkhanhel’s’k
+13579,98765,09/26/2025,clothing,vulputate vitae nisl,33,Rupiah,1773.91,credit card,out for delivery,Sudo
+67890,12345,04/25/2026,beauty products,congue diam id,71,Koruna,495.09,credit card,delivered,Všenory
+987654,67890,10/08/2025,sports equipment,parturient montes nascetur,29,Ruble,966.29,Cash on Delivery,delivered,Novonikol’sk
+12345,12345,06/24/2026,clothing,ut ultrices vel,57,Kwacha,859.12,Cash on Delivery,out for delivery,Mungwi
+445566,98765,06/18/2025,clothing,vestibulum sed magna,13,Manat,596.54,PayPal,in transit,Yeni Suraxanı
+12345,24680,12/17/2025,sports equipment,semper rutrum nulla,58,Real,1020.11,PayPal,in transit,Franco da Rocha
+445566,12345,08/06/2025,sports equipment,dapibus nulla suscipit,79,Yuan Renminbi,386.89,credit card,in transit,Huangqiao
+445566,12345,04/18/2026,home decor,metus aenean fermentum,20,Peso,1534.4,credit card,in transit,Camagüey
+12345,12345,01/23/2025,electronics,nulla nunc purus,33,Zloty,1678.02,credit card,delivered,Niebocko
+12345,67890,05/18/2025,electronics,quisque erat eros,48,Ruble,1276.18,Cash on Delivery,in transit,Molochnoye
+98765,24680,04/26/2026,electronics,semper interdum mauris,49,Yuan Renminbi,413.46,credit card,out for delivery,Qinshi
+112233,12345,05/01/2026,clothing,rutrum rutrum neque,66,Real,564.36,Cash on Delivery,out for delivery,Dois Vizinhos
+12345,12345,03/09/2025,clothing,id ornare imperdiet,50,Euro,1823.89,PayPal,delivered,Mosteiro
+12345,67890,03/28/2026,sports equipment,eget eleifend luctus,24,Yuan Renminbi,100.21,Cash on Delivery,out for delivery,Langchi
+12345,24680,01/23/2025,sports equipment,sem praesent id,4,Rial,1364.74,Cash on Delivery,delivered,Kavār
+12345,24680,09/19/2026,beauty products,lobortis vel dapibus,36,Real,1934.94,credit card,in transit,Gravataí
+987654,67890,12/01/2025,clothing,mus vivamus vestibulum,10,Shilling,1586.63,PayPal,in transit,Lodwar
+24680,98765,03/31/2026,beauty products,bibendum imperdiet nullam,35,Peso,1163.0,credit card,out for delivery,Sindangan
+987654,12345,05/30/2025,clothing,turpis enim blandit,95,Rupiah,275.15,credit card,in transit,Wololele A
+445566,24680,08/21/2026,electronics,vestibulum ante ipsum,84,Yen,1584.48,credit card,out for delivery,Iwade
+987654,98765,10/13/2026,beauty products,odio donec vitae,78,Zloty,586.48,credit card,out for delivery,Markowa
+54321,24680,05/12/2025,clothing,duis consequat dui,34,Peso,1219.41,Cash on Delivery,out for delivery,Tampakan
+98765,67890,11/23/2026,beauty products,nec euismod scelerisque,44,Yuan Renminbi,305.13,Cash on Delivery,out for delivery,Gaozhou
+778899,24680,01/30/2025,home decor,lectus suspendisse potenti,100,Dollar,290.96,credit card,out for delivery,Oka
+98765,12345,04/17/2025,beauty products,imperdiet sapien urna,73,Dram,1927.99,PayPal,out for delivery,Haykashen
+12345,24680,07/16/2025,electronics,nunc donec quis,38,Rupiah,886.83,Cash on Delivery,in transit,Mulyoagung
+54321,54321,08/03/2026,home decor,curabitur convallis duis,78,Rupiah,795.54,credit card,delivered,Bantu
+112233,67890,09/29/2025,home decor,at lorem integer,6,Yuan Renminbi,1001.81,PayPal,in transit,Zengjia
+67890,12345,03/20/2026,clothing,in faucibus orci,31,Peso,953.28,PayPal,out for delivery,Marcos Juárez
+778899,67890,01/24/2025,electronics,libero ut massa,54,Dollar,896.22,PayPal,in transit,Edson
+12345,12345,08/24/2026,clothing,aliquam sit amet,21,Yuan Renminbi,310.83,Cash on Delivery,out for delivery,Pinghu
+54321,24680,02/15/2025,beauty products,quam sapien varius,36,Guarani,567.11,credit card,delivered,Los Cedrales
+987654,67890,04/19/2026,beauty products,turpis adipiscing lorem,19,Peso,387.16,PayPal,in transit,Capayán
+112233,54321,03/22/2025,electronics,erat fermentum justo,20,Real,1000.26,credit card,delivered,Itatinga
+54321,67890,11/23/2025,electronics,suspendisse ornare consequat,74,Peso,1598.26,credit card,in transit,Kinamayan
+987654,24680,04/11/2025,electronics,semper interdum mauris,11,Yuan Renminbi,1543.5,Cash on Delivery,out for delivery,Hexi
+24680,98765,04/26/2026,beauty products,iaculis justo in,3,Dinar,443.32,credit card,in transit,Kamenica
+445566,54321,08/05/2025,sports equipment,faucibus orci luctus,30,Peso,576.6,Cash on Delivery,in transit,La Romana
+98765,12345,03/25/2026,beauty products,convallis duis consequat,75,Naira,213.49,credit card,in transit,Misau
+24680,54321,08/17/2025,home decor,quam nec dui,39,Peso,1421.97,credit card,out for delivery,Boca Chica
+98765,54321,09/13/2026,home decor,est congue elementum,16,Hryvnia,1754.74,credit card,out for delivery,Horodyshche
+445566,12345,09/30/2025,clothing,auctor gravida sem,59,Hryvnia,244.47,Cash on Delivery,out for delivery,Novomoskovs’k
+54321,98765,06/30/2026,electronics,sapien sapien non,88,Koruna,1399.57,credit card,in transit,Sezemice
+445566,54321,09/09/2025,clothing,eleifend donec ut,56,Yuan Renminbi,1282.51,Cash on Delivery,in transit,Luyi
+24680,67890,12/23/2025,clothing,molestie hendrerit at,14,Yuan Renminbi,658.01,credit card,out for delivery,Ma’ao
+13579,67890,11/15/2026,home decor,turpis elementum ligula,23,Yen,1226.45,PayPal,out for delivery,Tanushimarumachi-toyoki
+987654,54321,08/20/2026,sports equipment,quis lectus suspendisse,73,Krona,1498.06,Cash on Delivery,delivered,Tierp
+98765,98765,11/01/2025,clothing,nunc rhoncus dui,98,Euro,809.48,credit card,delivered,Malaga
+67890,98765,10/07/2025,electronics,nulla integer pede,48,Euro,1430.21,PayPal,delivered,Bagnères-de-Bigorre
+67890,24680,07/03/2026,sports equipment,neque sapien placerat,39,Franc,622.46,Cash on Delivery,out for delivery,Alindao
+24680,24680,08/29/2026,clothing,primis in faucibus,58,Yuan Renminbi,1180.17,PayPal,out for delivery,Ganquan
+98765,98765,02/10/2026,beauty products,nulla suspendisse potenti,55,Euro,1950.99,Cash on Delivery,in transit,Kimito
+778899,67890,06/10/2025,beauty products,nisl venenatis lacinia,36,Yuan Renminbi,300.73,Cash on Delivery,delivered,Xindong
+24680,12345,05/13/2026,sports equipment,donec ut mauris,78,Euro,1824.16,Cash on Delivery,in transit,Patrída
+13579,67890,10/29/2026,electronics,luctus tincidunt nulla,48,Bolivar,169.41,PayPal,delivered,El Real
+67890,98765,10/08/2026,beauty products,habitasse platea dictumst,44,Yuan Renminbi,1596.45,PayPal,delivered,Kangxung
+54321,24680,06/09/2026,home decor,suspendisse potenti in,63,Ruble,1587.11,Cash on Delivery,out for delivery,Ust’-Dzheguta
+67890,67890,03/22/2025,home decor,et tempus semper,11,Krona,614.59,credit card,delivered,Oxelösund
+98765,12345,09/07/2025,home decor,dictumst etiam faucibus,17,Euro,59.61,Cash on Delivery,in transit,Santarém
+13579,98765,05/13/2026,clothing,donec pharetra magna,59,Ruble,519.51,credit card,delivered,Monchegorsk
+445566,24680,07/12/2026,sports equipment,tincidunt eu felis,91,Yuan Renminbi,1992.42,Cash on Delivery,out for delivery,Haolaishan
+67890,12345,05/09/2025,electronics,interdum mauris non,92,Dollar,1055.5,credit card,delivered,Ettal
+778899,67890,05/23/2025,sports equipment,duis bibendum morbi,38,Hryvnia,1832.68,Cash on Delivery,out for delivery,Berezanka
+112233,98765,09/17/2025,beauty products,urna ut tellus,16,Rupiah,1019.39,credit card,out for delivery,Pakisaji
+12345,54321,04/28/2026,electronics,et eros vestibulum,32,Krona,1101.58,credit card,out for delivery,Lidingö
+778899,54321,09/15/2026,clothing,in lacus curabitur,27,Rupiah,1986.18,PayPal,in transit,Kadaka
+54321,54321,10/07/2026,beauty products,pretium nisl ut,29,Ruble,1265.88,credit card,delivered,Lokosovo
+98765,67890,04/10/2025,clothing,porttitor lorem id,52,Ruble,1832.05,PayPal,in transit,Listvyanskiy
+98765,54321,03/19/2025,electronics,augue vestibulum ante,22,Yuan Renminbi,738.75,credit card,delivered,Basar
+12345,24680,10/12/2026,clothing,sapien a libero,16,Ruble,830.59,PayPal,in transit,Dedenëvo
+987654,54321,06/24/2026,clothing,mus vivamus vestibulum,99,Rand,129.39,PayPal,out for delivery,Hartswater
+445566,12345,09/22/2025,beauty products,luctus tincidunt nulla,66,Shilling,294.31,Cash on Delivery,delivered,Xarardheere
+987654,12345,05/13/2026,home decor,luctus et ultrices,42,Lempira,104.92,credit card,delivered,La Estancia
+13579,67890,09/12/2025,electronics,quisque ut erat,11,Peso,551.32,PayPal,out for delivery,Taltal
+987654,67890,05/01/2025,clothing,sagittis nam congue,65,Ruble,1141.93,credit card,delivered,Nesterovskaya
+445566,98765,04/21/2025,electronics,lorem ipsum dolor,70,Dollar,709.72,credit card,out for delivery,Adelaide Mail Centre
+445566,12345,09/16/2025,clothing,proin leo odio,51,Euro,259.35,Cash on Delivery,in transit,Marseille
+13579,67890,10/05/2025,home decor,vestibulum rutrum rutrum,71,Yuan Renminbi,104.8,Cash on Delivery,out for delivery,Honglong
+67890,98765,03/06/2026,sports equipment,integer ac leo,25,Sol,1183.19,credit card,out for delivery,Soritor
+67890,54321,03/09/2026,electronics,ante vel ipsum,65,Yuan Renminbi,1810.88,PayPal,delivered,Changzhi
+98765,98765,09/10/2025,home decor,ultrices erat tortor,1,Lek,1006.96,Cash on Delivery,out for delivery,Hoçisht
+24680,24680,12/06/2025,home decor,eu orci mauris,88,Yuan Renminbi,1614.57,credit card,in transit,Tiepu
+112233,98765,01/17/2026,beauty products,pellentesque volutpat dui,80,Zloty,528.11,PayPal,delivered,Bojadła
+12345,12345,05/11/2025,sports equipment,lectus in est,47,Yuan Renminbi,614.72,Cash on Delivery,delivered,Yinkeng
+98765,67890,02/01/2025,beauty products,venenatis lacinia aenean,1,Yuan Renminbi,1409.15,Cash on Delivery,out for delivery,Mumen
+112233,67890,09/19/2026,home decor,gravida nisi at,88,Yuan Renminbi,1398.99,credit card,delivered,Nanjie
+445566,24680,02/12/2026,home decor,lacus at turpis,66,Ruble,1274.05,Cash on Delivery,delivered,Badar
+13579,67890,03/01/2025,sports equipment,quam pede lobortis,2,Rupiah,627.9,PayPal,delivered,Darungan
+24680,24680,07/25/2025,sports equipment,mauris enim leo,33,Ruble,133.8,PayPal,delivered,Sel’tso
+12345,12345,05/28/2026,electronics,nonummy integer non,40,Rupiah,1355.48,credit card,in transit,Mungkin
+987654,12345,08/09/2025,sports equipment,nec nisi vulputate,85,Rupiah,237.25,Cash on Delivery,out for delivery,Krajan Bakalan
+112233,98765,10/10/2025,clothing,elit proin risus,10,Krone,339.29,PayPal,delivered,Drammen
+445566,54321,12/03/2025,beauty products,eros suspendisse accumsan,98,Rupiah,1631.01,PayPal,out for delivery,Penanggungan
+445566,24680,12/28/2026,beauty products,ipsum integer a,62,Euro,969.26,Cash on Delivery,in transit,Meirinhas
+13579,54321,03/31/2026,clothing,pharetra magna vestibulum,82,Krone,982.98,PayPal,delivered,København
+67890,54321,07/09/2026,sports equipment,ipsum aliquam non,28,Yen,401.86,Cash on Delivery,out for delivery,Ginowan
+987654,98765,05/24/2025,clothing,mattis odio donec,78,Yuan Renminbi,969.19,credit card,delivered,Shangshaleng
+67890,54321,10/30/2025,home decor,turpis enim blandit,63,Rial,1618.88,PayPal,delivered,Al Qārah
+987654,24680,12/05/2025,sports equipment,augue vestibulum ante,70,Peso,530.15,Cash on Delivery,delivered,Tubalan
+54321,98765,11/05/2025,beauty products,mauris vulputate elementum,12,Franc,919.76,PayPal,in transit,Bassila
+12345,67890,11/12/2026,home decor,hac habitasse platea,23,Yuan Renminbi,1843.4,credit card,out for delivery,Mishan
+98765,24680,01/16/2025,home decor,lectus suspendisse potenti,23,Sol,569.67,credit card,delivered,Taquile
+112233,54321,03/04/2026,beauty products,id massa id,58,Zloty,429.15,Cash on Delivery,in transit,Nysa
+98765,12345,06/11/2026,sports equipment,nulla facilisi cras,17,Dinar,47.35,Cash on Delivery,delivered,Idvor
+54321,54321,06/11/2026,sports equipment,vivamus metus arcu,76,Peso,26.7,credit card,in transit,Babak
+24680,24680,07/24/2025,sports equipment,amet turpis elementum,73,Rupiah,687.39,credit card,in transit,Pagelaran
+112233,54321,10/27/2026,home decor,venenatis lacinia aenean,49,Euro,1285.6,credit card,in transit,Monte de Trigo
+987654,98765,09/21/2026,beauty products,rutrum rutrum neque,78,Dram,1288.59,PayPal,in transit,Goris
+24680,67890,01/17/2026,home decor,morbi porttitor lorem,75,Peso,618.26,PayPal,out for delivery,El Monte
+445566,98765,07/03/2025,electronics,gravida sem praesent,50,Yuan Renminbi,1084.83,Cash on Delivery,delivered,Zhanping
+778899,24680,03/12/2026,electronics,augue a suscipit,40,Peso,1220.27,credit card,in transit,Santo Tomás
+98765,67890,09/07/2025,sports equipment,in congue etiam,74,Rupee,207.98,credit card,in transit,Mandi Bahāuddīn
+445566,67890,03/02/2026,beauty products,sodales scelerisque mauris,74,Zloty,1766.7,PayPal,in transit,Szamotuły
+24680,24680,05/01/2026,home decor,nulla integer pede,69,Rupiah,622.81,PayPal,delivered,Tegalgunung
+67890,24680,12/18/2026,beauty products,feugiat et eros,23,Yuan Renminbi,1739.75,Cash on Delivery,delivered,Tewulike
+778899,24680,02/10/2025,electronics,nullam varius nulla,48,Rupiah,1096.42,credit card,delivered,Batusangkar
+12345,54321,10/26/2026,sports equipment,ac neque duis,45,Ruble,1870.65,PayPal,in transit,Myadzyel
+112233,67890,10/09/2026,sports equipment,mi integer ac,34,Yuan Renminbi,1791.0,credit card,in transit,Songping
+54321,24680,08/13/2025,clothing,congue diam id,18,Franc,745.86,Cash on Delivery,delivered,Zürich
+98765,24680,01/17/2026,electronics,tincidunt ante vel,87,Euro,917.06,PayPal,in transit,Boleiros
+24680,67890,08/20/2025,beauty products,posuere metus vitae,46,Koruna,316.69,PayPal,out for delivery,Seč
+445566,98765,01/08/2025,home decor,hendrerit at vulputate,79,Marka,762.5,PayPal,out for delivery,Pale
+24680,67890,12/28/2026,home decor,lectus in quam,53,Rupiah,1675.83,PayPal,delivered,Masaran
+98765,98765,12/24/2025,home decor,nibh ligula nec,41,Peso,1071.84,credit card,in transit,Digdig
+13579,12345,05/15/2026,electronics,lorem vitae mattis,49,Rupiah,965.55,credit card,out for delivery,Marang
+778899,24680,10/18/2025,sports equipment,sit amet erat,8,Krona,638.35,PayPal,in transit,Sölvesborg
+445566,54321,12/29/2025,home decor,eget tincidunt eget,98,Zloty,345.38,Cash on Delivery,in transit,Sierakowice
+445566,24680,01/12/2026,clothing,odio porttitor id,76,Yuan Renminbi,854.47,PayPal,out for delivery,Hengshui
+13579,24680,06/04/2026,sports equipment,morbi vestibulum velit,67,Rupiah,1143.6,credit card,delivered,Tlogotunggal
+112233,12345,06/01/2026,clothing,pellentesque eget nunc,23,Euro,418.57,Cash on Delivery,delivered,Noyal-sur-Vilaine
+13579,67890,07/24/2026,clothing,proin risus praesent,69,Dinar,1088.92,credit card,delivered,Kifrī
+13579,24680,08/16/2025,home decor,pede venenatis non,30,Euro,1416.93,Cash on Delivery,out for delivery,Paris 01
+67890,98765,05/05/2026,home decor,tortor duis mattis,80,Rupee,146.19,credit card,delivered,Albion
+98765,98765,11/09/2026,clothing,quis augue luctus,89,Yuan Renminbi,1259.42,PayPal,delivered,Songnan
+13579,24680,07/08/2025,sports equipment,rutrum rutrum neque,34,Zloty,1832.09,Cash on Delivery,out for delivery,Skrzyszów
+24680,98765,12/21/2025,clothing,volutpat dui maecenas,36,Yuan Renminbi,1309.85,Cash on Delivery,in transit,Hetang
+987654,67890,09/18/2026,sports equipment,consequat metus sapien,29,Peso,439.6,credit card,out for delivery,Bagumbayan
+24680,24680,10/06/2025,beauty products,vestibulum sed magna,52,Krona,1431.27,PayPal,delivered,Ånge
+24680,98765,08/10/2026,home decor,eleifend quam a,3,Euro,1884.48,PayPal,delivered,Noyelles-sous-Lens
+12345,54321,08/26/2025,home decor,eu nibh quisque,15,Peso,1466.84,PayPal,in transit,Veruela
+778899,67890,11/10/2025,clothing,at nunc commodo,61,Koruna,1883.51,credit card,in transit,Rtyně v Podkrkonoší
+54321,98765,02/17/2025,home decor,vestibulum proin eu,26,Peso,1292.54,PayPal,out for delivery,San Marcelino
+445566,24680,05/23/2026,sports equipment,sed tristique in,65,Euro,1549.48,Cash on Delivery,out for delivery,Casa Nova
+445566,24680,06/09/2026,sports equipment,nulla neque libero,29,Euro,276.37,PayPal,out for delivery,Roriz
+12345,98765,06/30/2026,clothing,quisque ut erat,69,Ruble,1192.17,PayPal,in transit,Kushchëvskaya
+12345,98765,01/23/2026,sports equipment,mattis odio donec,16,Real,1605.4,PayPal,delivered,Itaporanga
+445566,24680,04/26/2026,clothing,quam a odio,9,Yen,973.1,Cash on Delivery,out for delivery,Menuma
+12345,12345,04/10/2026,clothing,pellentesque eget nunc,13,Yuan Renminbi,658.14,Cash on Delivery,in transit,Zhutuo
+112233,54321,07/18/2025,home decor,nonummy integer non,36,Ruble,297.31,PayPal,in transit,Golovchino
+778899,67890,12/10/2026,beauty products,lobortis vel dapibus,73,Peso,1382.62,credit card,delivered,Carmen
+98765,12345,06/13/2025,electronics,ut ultrices vel,78,Yuan Renminbi,819.38,PayPal,in transit,Jiuxian
+778899,54321,06/27/2025,beauty products,aliquam non mauris,2,Sol,1908.53,Cash on Delivery,in transit,Santo Tomas
+445566,12345,08/13/2026,beauty products,pede ac diam,68,Euro,1416.16,Cash on Delivery,out for delivery,Diavatós
+12345,54321,04/06/2026,electronics,in faucibus orci,19,Peso,797.13,credit card,in transit,Laguna Salada
+778899,24680,01/11/2025,beauty products,vestibulum aliquet ultrices,82,Peso,176.89,Cash on Delivery,out for delivery,Antipolo
+13579,67890,04/03/2025,sports equipment,duis mattis egestas,5,Real,684.72,Cash on Delivery,out for delivery,Marataizes
+778899,98765,02/27/2026,sports equipment,faucibus accumsan odio,30,Yuan Renminbi,1281.56,PayPal,delivered,Huangliang
+67890,67890,01/16/2025,sports equipment,aliquam non mauris,97,Euro,345.63,credit card,out for delivery,Nadrupe
+778899,98765,03/16/2026,electronics,sollicitudin vitae consectetuer,88,Euro,343.11,credit card,in transit,Reggio Calabria
+445566,12345,05/10/2026,beauty products,maecenas rhoncus aliquam,81,Rupiah,669.36,Cash on Delivery,in transit,Nunutba
+112233,54321,08/23/2026,home decor,id mauris vulputate,12,Rial,628.15,credit card,in transit,Semīrom
+13579,24680,05/09/2026,clothing,nec dui luctus,95,Dollar,855.24,PayPal,out for delivery,Baie-D'Urfé
+67890,24680,03/18/2026,beauty products,neque aenean auctor,18,Yuan Renminbi,1771.96,credit card,delivered,Liujia
+778899,12345,04/18/2025,clothing,risus semper porta,46,Zloty,241.45,credit card,in transit,Zielonki
+778899,24680,08/25/2025,home decor,magna vestibulum aliquet,62,Krona,269.01,Cash on Delivery,in transit,Ulricehamn
+24680,24680,03/31/2026,clothing,orci luctus et,95,Somoni,491.66,credit card,delivered,Bahorí
+112233,12345,08/26/2025,electronics,erat curabitur gravida,22,Franc,311.8,PayPal,delivered,Mtsamdou
+13579,67890,03/04/2025,beauty products,id massa id,66,Rupiah,1123.88,credit card,out for delivery,Maurisu
+54321,24680,12/23/2025,sports equipment,mattis pulvinar nulla,80,Euro,1556.49,Cash on Delivery,delivered,Paris La Défense
+12345,12345,05/06/2025,home decor,ut ultrices vel,37,Peso,555.53,PayPal,in transit,Murillo
+67890,12345,01/02/2025,home decor,ipsum dolor sit,1,Lek,1470.5,PayPal,in transit,Gurra e Vogël
+54321,24680,01/25/2026,sports equipment,eget tempus vel,83,Euro,925.04,credit card,delivered,Muonio
+445566,54321,03/06/2026,home decor,congue etiam justo,46,Rupiah,906.83,Cash on Delivery,in transit,Bieto
+12345,54321,01/25/2025,home decor,curabitur at ipsum,64,Yuan Renminbi,1527.46,credit card,in transit,Zhujiang
+54321,67890,05/13/2026,home decor,maecenas tincidunt lacus,69,Shilling,46.84,Cash on Delivery,in transit,Nyachera
+98765,54321,02/03/2026,beauty products,pretium iaculis diam,65,Peso,1406.73,PayPal,out for delivery,Aanislag
+67890,24680,12/23/2026,sports equipment,ultricies eu nibh,89,Kip,825.01,Cash on Delivery,delivered,Xiang Ngeun
+445566,24680,03/03/2026,beauty products,ultrices erat tortor,82,Kyat,81.01,Cash on Delivery,out for delivery,Minbu
+987654,98765,05/09/2025,clothing,lacinia eget tincidunt,4,Peso,464.95,Cash on Delivery,out for delivery,Santa Rita
+98765,24680,08/27/2025,electronics,quam pede lobortis,64,Ruble,469.27,credit card,in transit,Tolstoy-Yurt
+54321,67890,04/25/2026,electronics,amet erat nulla,98,Rupee,1590.66,credit card,delivered,Monaragala
+98765,54321,04/07/2025,home decor,eget orci vehicula,57,Rupiah,1625.6,credit card,out for delivery,Randuagung
+12345,54321,05/08/2025,electronics,quis turpis eget,16,Peso,839.69,PayPal,out for delivery,Majagual
+112233,24680,08/07/2025,home decor,integer pede justo,97,Euro,436.65,PayPal,out for delivery,Nîmes
+778899,67890,02/21/2025,electronics,in sagittis dui,15,Dollar,1761.23,Cash on Delivery,in transit,Ondangwa
+98765,24680,07/06/2025,home decor,id sapien in,74,Zloty,391.84,Cash on Delivery,out for delivery,Czarna Białostocka
+67890,54321,08/24/2026,sports equipment,at turpis a,13,Vatu,1199.25,PayPal,delivered,Saratamata
+98765,67890,12/16/2025,sports equipment,vitae nisi nam,54,Yuan Renminbi,650.9,credit card,delivered,Jielin
+445566,54321,08/13/2025,sports equipment,condimentum id luctus,80,Yuan Renminbi,1440.54,PayPal,out for delivery,Huxingshan
+98765,12345,05/06/2025,home decor,mi in porttitor,75,Rupee,400.66,Cash on Delivery,delivered,Bhimbar
+112233,67890,10/21/2025,sports equipment,augue vestibulum ante,43,Ruble,1127.77,Cash on Delivery,in transit,Zhavoronki
+98765,67890,01/27/2026,clothing,morbi porttitor lorem,88,Yuan Renminbi,659.22,Cash on Delivery,delivered,Zishan
+12345,98765,07/20/2025,home decor,habitasse platea dictumst,65,Yuan Renminbi,1771.13,credit card,delivered,Xiaogang
+54321,54321,03/19/2025,electronics,morbi a ipsum,51,Yuan Renminbi,621.19,Cash on Delivery,in transit,Jiuchenggong
+112233,54321,07/29/2025,sports equipment,aliquam augue quam,54,Peso,675.79,Cash on Delivery,delivered,Las Americas
+24680,24680,04/02/2025,clothing,neque aenean auctor,78,Yuan Renminbi,1210.62,PayPal,out for delivery,Qiewa
+67890,67890,02/01/2025,clothing,nibh quisque id,11,Real,1477.58,PayPal,in transit,Piraju
+112233,12345,11/20/2026,beauty products,pellentesque at nulla,65,Baht,1589.0,Cash on Delivery,out for delivery,Nakhon Pathom
+24680,24680,04/14/2026,sports equipment,duis at velit,19,Dinar,183.26,Cash on Delivery,in transit,Nāḩiyat Baḩār
+98765,54321,09/10/2026,home decor,lobortis est phasellus,62,Koruna,175.98,Cash on Delivery,in transit,Chrastava
+445566,54321,10/31/2026,sports equipment,molestie hendrerit at,11,Bolivar,1584.18,credit card,out for delivery,San Francisco de Yare
+445566,67890,02/19/2025,clothing,tellus semper interdum,91,Krona,1837.79,Cash on Delivery,out for delivery,Stockholm
+987654,67890,03/31/2025,electronics,elit proin risus,54,Euro,1698.68,Cash on Delivery,out for delivery,Paris 01
+778899,98765,05/24/2025,sports equipment,pharetra magna vestibulum,68,Ruble,845.71,PayPal,out for delivery,Ust-Maya
+778899,98765,06/14/2026,clothing,dictumst etiam faucibus,22,Koruna,1216.79,credit card,out for delivery,Dobšice
+778899,98765,06/12/2026,clothing,in ante vestibulum,69,Peso,1481.06,PayPal,out for delivery,Talagante
+13579,67890,07/29/2026,electronics,tristique fusce congue,12,Dollar,1387.65,Cash on Delivery,delivered,Omaha
+13579,12345,12/30/2026,sports equipment,habitasse platea dictumst,71,Krona,993.2,PayPal,out for delivery,Kalmar
+67890,24680,03/11/2025,beauty products,luctus et ultrices,8,Krona,863.13,Cash on Delivery,out for delivery,Göteborg
+12345,12345,07/31/2025,sports equipment,sit amet nulla,100,Yuan Renminbi,53.6,credit card,in transit,Hezhai
+445566,54321,09/19/2025,beauty products,bibendum morbi non,72,Hryvnia,1831.69,credit card,in transit,Krasne
+445566,67890,08/13/2025,beauty products,in eleifend quam,81,Yen,1790.07,credit card,out for delivery,Gujō
+112233,67890,08/30/2025,electronics,lectus in quam,37,Euro,1627.45,Cash on Delivery,out for delivery,Haarlem
+445566,98765,12/25/2025,home decor,mauris ullamcorper purus,86,Dalasi,1639.56,Cash on Delivery,out for delivery,Sutukoba
+445566,67890,12/11/2025,home decor,luctus et ultrices,85,Dollar,556.44,Cash on Delivery,in transit,Kerikeri
+987654,12345,02/28/2026,clothing,cras in purus,30,Krona,986.29,PayPal,in transit,Habo
+112233,12345,09/13/2025,home decor,donec diam neque,80,Ruble,1220.07,Cash on Delivery,in transit,Kastsyukovichy
+778899,24680,05/03/2026,home decor,sit amet erat,27,Ruble,959.66,credit card,delivered,Novogornyy
+112233,24680,03/24/2025,home decor,duis bibendum morbi,11,Hryvnia,1317.76,Cash on Delivery,delivered,Zaliztsi
+778899,67890,09/28/2026,sports equipment,mi in porttitor,83,Ruble,1889.24,credit card,out for delivery,Narach
+112233,24680,09/23/2026,beauty products,tortor sollicitudin mi,49,Bolivar,210.81,PayPal,delivered,Las Tejerías
+112233,12345,08/21/2025,clothing,ut blandit non,5,Naira,1247.91,Cash on Delivery,out for delivery,Samamiya
+445566,12345,01/01/2025,home decor,quisque ut erat,63,Yen,199.08,credit card,delivered,Sapporo
+445566,67890,07/14/2025,electronics,convallis nunc proin,75,Rupiah,1849.86,Cash on Delivery,out for delivery,Nangalimang
+112233,24680,04/15/2025,home decor,congue elementum in,42,Dollar,718.96,credit card,delivered,Lautoka
+67890,98765,09/21/2025,electronics,tempus vel pede,66,Real,1469.88,PayPal,out for delivery,Dom Pedrito
+12345,98765,07/05/2026,electronics,mollis molestie lorem,19,Shilling,1160.05,credit card,delivered,Kasese
+987654,67890,03/16/2026,clothing,quis turpis eget,35,Dong,439.95,PayPal,delivered,Chợ Mới
+54321,67890,12/03/2025,electronics,nibh quisque id,84,Euro,494.8,Cash on Delivery,out for delivery,Delft
+24680,12345,04/07/2025,home decor,suscipit ligula in,9,Yuan Renminbi,1991.38,credit card,out for delivery,Gongping
+13579,67890,10/27/2026,beauty products,in consequat ut,72,Yuan Renminbi,424.95,credit card,out for delivery,Handaqi
+445566,98765,02/23/2025,beauty products,eu nibh quisque,53,Ruble,806.7,Cash on Delivery,in transit,Krasnokumskoye
+987654,12345,04/04/2026,clothing,amet cursus id,81,Yuan Renminbi,806.61,Cash on Delivery,in transit,Neiguan
+445566,67890,03/18/2026,beauty products,lacus at turpis,36,Zloty,834.69,PayPal,delivered,Opatów
+445566,67890,07/17/2026,beauty products,iaculis diam erat,97,Yuan Renminbi,1009.42,credit card,out for delivery,Jianshan
+778899,54321,10/04/2025,clothing,ut suscipit a,89,Yuan Renminbi,1406.18,Cash on Delivery,out for delivery,Liangdang Chengguanzhen
+13579,98765,06/22/2025,sports equipment,cursus id turpis,75,Euro,1556.02,credit card,delivered,Sochaux
+112233,98765,09/10/2025,electronics,mattis egestas metus,33,Hryvnia,1773.26,credit card,delivered,Kaniv
